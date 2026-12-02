@@ -1,55 +1,55 @@
 {
   "kotlin-blog": {
-    "last_article_date": "2026-11-30",
-    "last_checked": "2026-11-30T17:44:45Z",
+    "last_article_date": "2026-12-01",
+    "last_checked": "2026-12-02T00:41:25Z",
     "cadence_days": 7,
-    "days_since_last": 0,
+    "days_since_last": 1,
     "health": "active",
     "consecutive_empty_cycles": 0
   },
   "android-developers-blog": {
     "last_article_date": "2026-11-19",
-    "last_checked": "2026-11-30T17:44:47Z",
+    "last_checked": "2026-12-02T00:41:26Z",
     "cadence_days": 4,
-    "days_since_last": 11,
-    "health": "slowing",
-    "consecutive_empty_cycles": 10
+    "days_since_last": 13,
+    "health": "stale",
+    "consecutive_empty_cycles": 11
   },
   "android-developers-medium": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:47Z",
+    "last_checked": "2026-12-02T00:41:27Z",
     "cadence_days": 3,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "jetbrains-blog": {
-    "last_article_date": "2026-11-30",
-    "last_checked": "2026-11-30T17:44:47Z",
+    "last_article_date": "2026-12-01",
+    "last_checked": "2026-12-02T00:41:27Z",
     "cadence_days": 3,
-    "days_since_last": 0,
+    "days_since_last": 1,
     "health": "active",
     "consecutive_empty_cycles": 0
   },
   "proandroiddev": {
     "last_article_date": "2026-11-29",
-    "last_checked": "2026-11-30T17:44:48Z",
+    "last_checked": "2026-12-02T00:41:27Z",
     "cadence_days": 2,
+    "days_since_last": 3,
+    "health": "active",
+    "consecutive_empty_cycles": 1
+  },
+  "medium-kotlin-tag": {
+    "last_article_date": "2026-12-01",
+    "last_checked": "2026-12-02T00:41:27Z",
+    "cadence_days": 1,
     "days_since_last": 1,
     "health": "active",
     "consecutive_empty_cycles": 0
   },
-  "medium-kotlin-tag": {
-    "last_article_date": "2026-11-30",
-    "last_checked": "2026-11-30T17:44:48Z",
-    "cadence_days": 1,
-    "days_since_last": 0,
-    "health": "active",
-    "consecutive_empty_cycles": 0
-  },
   "medium-android-tag": {
-    "last_article_date": "2026-11-30",
-    "last_checked": "2026-11-30T17:44:48Z",
+    "last_article_date": "2026-12-02",
+    "last_checked": "2026-12-02T00:41:27Z",
     "cadence_days": 1,
     "days_since_last": 0,
     "health": "active",
@@ -57,243 +57,243 @@
   },
   "zac-sweers": {
     "last_article_date": "2026-11-06",
-    "last_checked": "2026-11-30T17:44:48Z",
+    "last_checked": "2026-12-02T00:41:27Z",
     "cadence_days": 30,
-    "days_since_last": 24,
+    "days_since_last": 26,
     "health": "active",
-    "consecutive_empty_cycles": 24
+    "consecutive_empty_cycles": 25
   },
   "jeroen-mols": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:49Z",
+    "last_checked": "2026-12-02T00:41:28Z",
     "cadence_days": 30,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "commonsware": {
     "last_article_date": "2026-11-25",
-    "last_checked": "2026-11-30T17:44:49Z",
+    "last_checked": "2026-12-02T00:41:28Z",
     "cadence_days": 3,
-    "days_since_last": 5,
+    "days_since_last": 7,
     "health": "slowing",
-    "consecutive_empty_cycles": 4
+    "consecutive_empty_cycles": 5
   },
   "dan-lew": {
     "last_article_date": "2026-09-15",
-    "last_checked": "2026-11-30T17:44:49Z",
+    "last_checked": "2026-12-02T00:41:28Z",
     "cadence_days": 60,
-    "days_since_last": 76,
+    "days_since_last": 78,
     "health": "active",
-    "consecutive_empty_cycles": 75
+    "consecutive_empty_cycles": 76
   },
   "hannes-dorfmann": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:49Z",
+    "last_checked": "2026-12-02T00:41:28Z",
     "cadence_days": 60,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "john-oreilly": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:50Z",
+    "last_checked": "2026-12-02T00:41:29Z",
     "cadence_days": 14,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 9
+    "consecutive_empty_cycles": 10
   },
   "styling-android": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:52Z",
+    "last_checked": "2026-12-02T00:41:30Z",
     "cadence_days": 21,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 148
+    "consecutive_empty_cycles": 149
   },
   "kotlinconf": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:52Z",
+    "last_checked": "2026-12-02T00:41:30Z",
     "cadence_days": 365,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "droidcon": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:52Z",
+    "last_checked": "2026-12-02T00:41:30Z",
     "cadence_days": 30,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "lib-coroutines": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:53Z",
+    "last_checked": "2026-12-02T00:41:30Z",
     "cadence_days": 30,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "lib-serialization": {
     "last_article_date": "2026-11-11",
-    "last_checked": "2026-11-30T17:44:53Z",
+    "last_checked": "2026-12-02T00:41:30Z",
     "cadence_days": 30,
-    "days_since_last": 19,
+    "days_since_last": 21,
     "health": "active",
-    "consecutive_empty_cycles": 18
+    "consecutive_empty_cycles": 19
   },
   "lib-datetime": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:54Z",
+    "last_checked": "2026-12-02T00:41:31Z",
     "cadence_days": 60,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "lib-ksp": {
     "last_article_date": "2026-11-13",
-    "last_checked": "2026-11-30T17:44:54Z",
+    "last_checked": "2026-12-02T00:41:31Z",
     "cadence_days": 14,
-    "days_since_last": 17,
+    "days_since_last": 19,
     "health": "active",
-    "consecutive_empty_cycles": 16
+    "consecutive_empty_cycles": 17
   },
   "lib-ktor": {
     "last_article_date": "2026-11-25",
-    "last_checked": "2026-11-30T17:44:55Z",
+    "last_checked": "2026-12-02T00:41:31Z",
     "cadence_days": 21,
-    "days_since_last": 5,
+    "days_since_last": 7,
     "health": "active",
-    "consecutive_empty_cycles": 5
+    "consecutive_empty_cycles": 6
   },
   "lib-retrofit": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:55Z",
+    "last_checked": "2026-12-02T00:41:32Z",
     "cadence_days": 60,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "lib-okhttp": {
     "last_article_date": "2026-10-22",
-    "last_checked": "2026-11-30T17:44:56Z",
+    "last_checked": "2026-12-02T00:41:32Z",
     "cadence_days": 30,
-    "days_since_last": 39,
+    "days_since_last": 41,
     "health": "active",
-    "consecutive_empty_cycles": 39
+    "consecutive_empty_cycles": 40
   },
   "lib-hilt-dagger": {
     "last_article_date": "2026-07-06",
-    "last_checked": "2026-11-30T17:44:56Z",
+    "last_checked": "2026-12-02T00:41:32Z",
     "cadence_days": 30,
-    "days_since_last": 147,
+    "days_since_last": 149,
     "health": "stale",
     "consecutive_empty_cycles": 0
   },
   "lib-koin": {
     "last_article_date": "2026-11-04",
-    "last_checked": "2026-11-30T17:44:57Z",
+    "last_checked": "2026-12-02T00:41:33Z",
     "cadence_days": 21,
-    "days_since_last": 26,
+    "days_since_last": 28,
     "health": "active",
-    "consecutive_empty_cycles": 26
+    "consecutive_empty_cycles": 27
   },
   "lib-androidx": {
     "last_article_date": "2026-09-23",
-    "last_checked": "2026-11-30T17:44:57Z",
+    "last_checked": "2026-12-02T00:41:33Z",
     "cadence_days": 7,
-    "days_since_last": 68,
+    "days_since_last": 70,
     "health": "dead",
-    "consecutive_empty_cycles": 55
+    "consecutive_empty_cycles": 56
   },
   "lib-compose-multiplatform": {
-    "last_article_date": "2026-11-28",
-    "last_checked": "2026-11-30T17:44:57Z",
+    "last_article_date": "2026-12-01",
+    "last_checked": "2026-12-02T00:41:33Z",
     "cadence_days": 21,
-    "days_since_last": 2,
+    "days_since_last": 1,
     "health": "active",
-    "consecutive_empty_cycles": 2
+    "consecutive_empty_cycles": 0
   },
   "lib-coil": {
     "last_article_date": "2026-09-18",
-    "last_checked": "2026-11-30T17:44:58Z",
+    "last_checked": "2026-12-02T00:41:34Z",
     "cadence_days": 30,
-    "days_since_last": 73,
+    "days_since_last": 75,
     "health": "slowing",
-    "consecutive_empty_cycles": 73
+    "consecutive_empty_cycles": 74
   },
   "lib-sqldelight": {
     "last_article_date": "2026-10-06",
-    "last_checked": "2026-11-30T17:44:59Z",
+    "last_checked": "2026-12-02T00:41:34Z",
     "cadence_days": 30,
-    "days_since_last": 55,
+    "days_since_last": 57,
     "health": "slowing",
-    "consecutive_empty_cycles": 54
+    "consecutive_empty_cycles": 55
   },
   "lib-gradle-agp": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:59Z",
+    "last_checked": "2026-12-02T00:41:34Z",
     "cadence_days": 30,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "lib-detekt": {
     "last_article_date": "2026-11-29",
-    "last_checked": "2026-11-30T17:45:00Z",
+    "last_checked": "2026-12-02T00:41:35Z",
+    "cadence_days": 30,
+    "days_since_last": 3,
+    "health": "active",
+    "consecutive_empty_cycles": 1
+  },
+  "lib-turbine": {
+    "last_article_date": null,
+    "last_checked": "2026-12-02T00:41:35Z",
+    "cadence_days": 60,
+    "days_since_last": null,
+    "health": "unknown",
+    "consecutive_empty_cycles": 150
+  },
+  "lib-mockk": {
+    "last_article_date": "2026-12-01",
+    "last_checked": "2026-12-02T00:41:36Z",
     "cadence_days": 30,
     "days_since_last": 1,
     "health": "active",
     "consecutive_empty_cycles": 0
   },
-  "lib-turbine": {
-    "last_article_date": null,
-    "last_checked": "2026-11-30T17:45:00Z",
-    "cadence_days": 60,
-    "days_since_last": null,
-    "health": "unknown",
-    "consecutive_empty_cycles": 149
-  },
-  "lib-mockk": {
-    "last_article_date": "2026-11-07",
-    "last_checked": "2026-11-30T17:45:01Z",
-    "cadence_days": 30,
-    "days_since_last": 23,
-    "health": "active",
-    "consecutive_empty_cycles": 22
-  },
   "lib-paparazzi": {
     "last_article_date": "2026-09-28",
-    "last_checked": "2026-11-30T17:45:01Z",
+    "last_checked": "2026-12-02T00:41:36Z",
     "cadence_days": 45,
-    "days_since_last": 63,
+    "days_since_last": 65,
     "health": "active",
-    "consecutive_empty_cycles": 62
+    "consecutive_empty_cycles": 63
   },
   "lib-decompose": {
     "last_article_date": "2026-11-10",
-    "last_checked": "2026-11-30T17:45:02Z",
+    "last_checked": "2026-12-02T00:41:37Z",
     "cadence_days": 30,
-    "days_since_last": 20,
+    "days_since_last": 22,
     "health": "active",
-    "consecutive_empty_cycles": 19
+    "consecutive_empty_cycles": 20
   },
   "lib-voyager": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:45:03Z",
+    "last_checked": "2026-12-02T00:41:38Z",
     "cadence_days": 45,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 149
+    "consecutive_empty_cycles": 150
   },
   "lib-arrow": {
     "last_article_date": "2026-11-23",
-    "last_checked": "2026-11-30T17:45:04Z",
+    "last_checked": "2026-12-02T00:41:38Z",
     "cadence_days": 30,
-    "days_since_last": 7,
+    "days_since_last": 9,
     "health": "active",
-    "consecutive_empty_cycles": 7
+    "consecutive_empty_cycles": 8
   },
   "kotlin-slack-archive": {
     "last_article_date": null,
@@ -305,154 +305,154 @@
   },
   "reddit-androiddev": {
     "last_article_date": "2026-11-17",
-    "last_checked": "2026-11-30T17:45:04Z",
+    "last_checked": "2026-12-02T00:41:39Z",
     "cadence_days": 1,
-    "days_since_last": 13,
+    "days_since_last": 15,
     "health": "dead",
-    "consecutive_empty_cycles": 13
+    "consecutive_empty_cycles": 14
   },
   "reddit-kotlin": {
     "last_article_date": "2026-11-10",
-    "last_checked": "2026-11-30T17:45:05Z",
+    "last_checked": "2026-12-02T00:41:39Z",
     "cadence_days": 1,
-    "days_since_last": 20,
+    "days_since_last": 22,
     "health": "dead",
-    "consecutive_empty_cycles": 20
+    "consecutive_empty_cycles": 21
   },
   "slack-android": {
     "last_article_date": "2026-07-08",
-    "last_checked": "2026-11-30T17:45:04Z",
+    "last_checked": "2026-12-02T00:41:38Z",
     "cadence_days": 1,
-    "days_since_last": 145,
+    "days_since_last": 147,
     "health": "dead",
-    "consecutive_empty_cycles": 144
+    "consecutive_empty_cycles": 145
   },
   "slack-compose": {
     "last_article_date": "2026-07-07",
-    "last_checked": "2026-11-30T17:45:04Z",
-    "cadence_days": 1,
-    "days_since_last": 146,
-    "health": "dead",
-    "consecutive_empty_cycles": 144
-  },
-  "slack-compose-android": {
-    "last_article_date": null,
-    "last_checked": "2026-11-30T17:45:04Z",
-    "cadence_days": 1,
-    "days_since_last": null,
-    "health": "unknown",
-    "consecutive_empty_cycles": 145
-  },
-  "slack-compose-mp": {
-    "last_article_date": null,
-    "last_checked": "2026-11-30T17:45:04Z",
-    "cadence_days": 1,
-    "days_since_last": null,
-    "health": "unknown",
-    "consecutive_empty_cycles": 145
-  },
-  "slack-multiplatform": {
-    "last_article_date": "2026-07-08",
-    "last_checked": "2026-11-30T17:45:04Z",
-    "cadence_days": 1,
-    "days_since_last": 145,
-    "health": "dead",
-    "consecutive_empty_cycles": 144
-  },
-  "slack-coroutines": {
-    "last_article_date": "2026-07-09",
-    "last_checked": "2026-11-30T17:45:04Z",
-    "cadence_days": 1,
-    "days_since_last": 144,
-    "health": "dead",
-    "consecutive_empty_cycles": 144
-  },
-  "slack-announcements": {
-    "last_article_date": "2026-07-09",
-    "last_checked": "2026-11-30T17:45:04Z",
-    "cadence_days": 1,
-    "days_since_last": 144,
-    "health": "dead",
-    "consecutive_empty_cycles": 144
-  },
-  "slack-gradle": {
-    "last_article_date": "2026-07-09",
-    "last_checked": "2026-11-30T17:45:04Z",
-    "cadence_days": 1,
-    "days_since_last": 144,
-    "health": "dead",
-    "consecutive_empty_cycles": 144
-  },
-  "slack-ktor": {
-    "last_article_date": null,
-    "last_checked": "2026-11-30T17:45:04Z",
-    "cadence_days": 1,
-    "days_since_last": null,
-    "health": "unknown",
-    "consecutive_empty_cycles": 145
-  },
-  "slack-ksp": {
-    "last_article_date": "2026-07-05",
-    "last_checked": "2026-11-30T17:45:04Z",
+    "last_checked": "2026-12-02T00:41:38Z",
     "cadence_days": 1,
     "days_since_last": 148,
     "health": "dead",
-    "consecutive_empty_cycles": 144
+    "consecutive_empty_cycles": 145
+  },
+  "slack-compose-android": {
+    "last_article_date": null,
+    "last_checked": "2026-12-02T00:41:38Z",
+    "cadence_days": 1,
+    "days_since_last": null,
+    "health": "unknown",
+    "consecutive_empty_cycles": 146
+  },
+  "slack-compose-mp": {
+    "last_article_date": null,
+    "last_checked": "2026-12-02T00:41:38Z",
+    "cadence_days": 1,
+    "days_since_last": null,
+    "health": "unknown",
+    "consecutive_empty_cycles": 146
+  },
+  "slack-multiplatform": {
+    "last_article_date": "2026-07-08",
+    "last_checked": "2026-12-02T00:41:38Z",
+    "cadence_days": 1,
+    "days_since_last": 147,
+    "health": "dead",
+    "consecutive_empty_cycles": 145
+  },
+  "slack-coroutines": {
+    "last_article_date": "2026-07-09",
+    "last_checked": "2026-12-02T00:41:39Z",
+    "cadence_days": 1,
+    "days_since_last": 146,
+    "health": "dead",
+    "consecutive_empty_cycles": 145
+  },
+  "slack-announcements": {
+    "last_article_date": "2026-07-09",
+    "last_checked": "2026-12-02T00:41:39Z",
+    "cadence_days": 1,
+    "days_since_last": 146,
+    "health": "dead",
+    "consecutive_empty_cycles": 145
+  },
+  "slack-gradle": {
+    "last_article_date": "2026-07-09",
+    "last_checked": "2026-12-02T00:41:39Z",
+    "cadence_days": 1,
+    "days_since_last": 146,
+    "health": "dead",
+    "consecutive_empty_cycles": 145
+  },
+  "slack-ktor": {
+    "last_article_date": null,
+    "last_checked": "2026-12-02T00:41:39Z",
+    "cadence_days": 1,
+    "days_since_last": null,
+    "health": "unknown",
+    "consecutive_empty_cycles": 146
+  },
+  "slack-ksp": {
+    "last_article_date": "2026-07-05",
+    "last_checked": "2026-12-02T00:41:39Z",
+    "cadence_days": 1,
+    "days_since_last": 150,
+    "health": "dead",
+    "consecutive_empty_cycles": 145
   },
   "slack-koog": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:45:04Z",
+    "last_checked": "2026-12-02T00:41:39Z",
     "cadence_days": 1,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 145
+    "consecutive_empty_cycles": 146
   },
   "slack-mcp-sdk": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:45:04Z",
+    "last_checked": "2026-12-02T00:41:39Z",
     "cadence_days": 1,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 145
+    "consecutive_empty_cycles": 146
   },
   "kotlin-youtube": {
-    "last_article_date": "2026-11-30",
-    "last_checked": "2026-11-30T17:44:46Z",
+    "last_article_date": "2026-12-01",
+    "last_checked": "2026-12-02T00:41:25Z",
     "cadence_days": 14,
-    "days_since_last": 0,
+    "days_since_last": 1,
     "health": "active",
     "consecutive_empty_cycles": 0
   },
   "android-developers-youtube": {
-    "last_article_date": "2026-11-25",
-    "last_checked": "2026-11-30T17:44:46Z",
+    "last_article_date": "2026-12-01",
+    "last_checked": "2026-12-02T00:41:25Z",
     "cadence_days": 3,
-    "days_since_last": 5,
-    "health": "slowing",
-    "consecutive_empty_cycles": 4
+    "days_since_last": 1,
+    "health": "active",
+    "consecutive_empty_cycles": 0
   },
   "intellij-idea-youtube": {
     "last_article_date": "2026-08-14",
-    "last_checked": "2026-11-30T17:44:46Z",
+    "last_checked": "2026-12-02T00:41:25Z",
     "cadence_days": 5,
-    "days_since_last": 108,
+    "days_since_last": 110,
     "health": "dead",
-    "consecutive_empty_cycles": 106
+    "consecutive_empty_cycles": 107
   },
   "goto-conferences-youtube": {
     "last_article_date": "2026-10-15",
-    "last_checked": "2026-11-30T17:44:46Z",
+    "last_checked": "2026-12-02T00:41:25Z",
     "cadence_days": 5,
-    "days_since_last": 46,
+    "days_since_last": 48,
     "health": "dead",
-    "consecutive_empty_cycles": 45
+    "consecutive_empty_cycles": 46
   },
   "droidcon-italy-youtube": {
     "last_article_date": null,
-    "last_checked": "2026-11-30T17:44:46Z",
+    "last_checked": "2026-12-02T00:41:26Z",
     "cadence_days": 30,
     "days_since_last": null,
     "health": "unknown",
-    "consecutive_empty_cycles": 120
+    "consecutive_empty_cycles": 121
   }
 }
