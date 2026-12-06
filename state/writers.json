@@ -121,9 +121,9 @@
     ]
   },
   "ab-nay": {
-    "articles": 9,
+    "articles": 10,
     "first_seen": "2026-07-29",
-    "last_seen": "2026-10-06",
+    "last_seen": "2026-12-06",
     "name": "AB nay",
     "photo": null,
     "profile": null,
@@ -567,9 +567,9 @@
     ]
   },
   "ajay-prajapati": {
-    "articles": 5,
+    "articles": 6,
     "first_seen": "2026-10-22",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-05",
     "name": "Ajay Prajapati",
     "photo": null,
     "profile": null,
@@ -876,6 +876,17 @@
     "profile": null,
     "sources": [
       "medium-kotlin-tag"
+    ]
+  },
+  "ali-ardal": {
+    "articles": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "name": "Ali Ardal",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
     ]
   },
   "ali-ziwa": {
@@ -2040,10 +2051,21 @@
       "proandroiddev"
     ]
   },
+  "ashiqu-ali": {
+    "articles": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "name": "Ashiqu Ali",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "ashirumermalik": {
-    "articles": 26,
+    "articles": 27,
     "first_seen": "2026-09-28",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "name": "Ashirumermalik",
     "photo": null,
     "profile": null,
@@ -2107,9 +2129,9 @@
     ]
   },
   "aslam-hossin": {
-    "articles": 14,
+    "articles": 15,
     "first_seen": "2026-10-03",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-06",
     "name": "Aslam Hossin",
     "photo": null,
     "profile": null,
@@ -4263,6 +4285,17 @@
       "medium-kotlin-tag"
     ]
   },
+  "enesmutlu": {
+    "articles": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "name": "Enesmutlu",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "er-muruganantham": {
     "articles": 1,
     "first_seen": "2026-08-12",
@@ -5677,9 +5710,9 @@
     ]
   },
   "irsath-kareem": {
-    "articles": 2,
+    "articles": 7,
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-23",
+    "last_seen": "2026-12-06",
     "name": "Irsath Kareem",
     "photo": null,
     "profile": null,
@@ -6987,9 +7020,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 27,
+    "articles": 28,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -8224,6 +8257,17 @@
       "lib-ksp"
     ]
   },
+  "mmelson": {
+    "articles": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "name": "Mmelson",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "mobile-app-developer": {
     "articles": 3,
     "first_seen": "2026-08-20",
@@ -9211,9 +9255,9 @@
     ]
   },
   "olonho": {
-    "articles": 149,
+    "articles": 150,
     "first_seen": "2026-07-15",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "name": "olonho",
     "photo": null,
     "profile": null,
@@ -10390,14 +10434,15 @@
     ]
   },
   "richa-sharma": {
-    "articles": 2,
+    "articles": 3,
     "first_seen": "2026-07-27",
-    "last_seen": "2026-07-31",
+    "last_seen": "2026-12-06",
     "name": "Richa Sharma",
     "photo": null,
     "profile": null,
     "sources": [
-      "proandroiddev"
+      "proandroiddev",
+      "medium-android-tag"
     ]
   },
   "richie-mitish": {
@@ -11162,6 +11207,17 @@
       "medium-kotlin-tag"
     ]
   },
+  "satyyam-das": {
+    "articles": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "name": "Satyyam Das",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "saugat-menon": {
     "articles": 1,
     "first_seen": "2026-08-05",
@@ -11361,9 +11417,9 @@
     ]
   },
   "shakibul-islam-shakib": {
-    "articles": 3,
+    "articles": 5,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "name": "Shakibul Islam Shakib",
     "photo": null,
     "profile": null,
