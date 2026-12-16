@@ -1,11 +1,20 @@
 [
   {
-    "term": "mobile",
+    "term": "android cli",
     "count": 3,
     "seen_in": [
-      "Live Translated Captions on Mobile Video",
-      "Google Play ASO for Mobile Card Games in 2026: Ask Play, Custom Store Listings & Android Vitals",
-      "How Digital Entertainment Is Changing the Way Pakistanis Enjoy Mobile Gaming"
+      "Catch common performance issues with the Jetpack Compose performance skill with Android CLI",
+      "Entri builds faster with Android CLI",
+      "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills"
+    ]
+  },
+  {
+    "term": "game",
+    "count": 3,
+    "seen_in": [
+      "Building a 30-Game Offline Card Strategy Trainer in Flutter (No Real-Money Gambling)",
+      "444HQ Game — Discover an Exciting World of Mobile Gaming",
+      "Z77 Game — Explore a New World of Mobile Entertainment"
     ]
   }
 ]
