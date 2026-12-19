@@ -1165,9 +1165,9 @@
     ]
   },
   "amit": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-08-06",
-    "last_seen": "2026-08-06",
+    "last_seen": "2026-12-19",
     "name": "Amit",
     "photo": null,
     "profile": null,
@@ -1508,9 +1508,9 @@
     ]
   },
   "android-developers": {
-    "articles": 91,
+    "articles": 92,
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-18",
     "name": "Android Developers",
     "photo": null,
     "profile": null,
@@ -1555,9 +1555,9 @@
     ]
   },
   "androidlab-by-andre": {
-    "articles": 85,
+    "articles": 89,
     "first_seen": "2026-07-29",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "name": "AndroidLab by Andre",
     "photo": null,
     "profile": null,
@@ -2850,9 +2850,9 @@
     ]
   },
   "boudhayan-biswas": {
-    "articles": 6,
+    "articles": 7,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-19",
     "name": "Boudhayan Biswas",
     "photo": null,
     "profile": null,
@@ -3016,9 +3016,9 @@
     ]
   },
   "carlos-mart-nez": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-19",
     "name": "Carlos Martínez",
     "photo": null,
     "profile": null,
@@ -3071,9 +3071,9 @@
     ]
   },
   "cem-d-rman": {
-    "articles": 4,
+    "articles": 5,
     "first_seen": "2026-08-23",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-19",
     "name": "Cem Dırman",
     "photo": null,
     "profile": null,
@@ -3613,7 +3613,7 @@
     ]
   },
   "dan-lew": {
-    "articles": 7,
+    "articles": 8,
     "first_seen": "2026-08-17",
     "last_seen": "2026-09-15",
     "name": "Dan Lew",
@@ -4120,6 +4120,18 @@
       "medium-kotlin-tag"
     ]
   },
+  "dkhalanskyjb": {
+    "articles": 3,
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "name": "dkhalanskyjb",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "lib-coroutines",
+      "lib-datetime"
+    ]
+  },
   "dmitrii-korovin": {
     "articles": 1,
     "first_seen": "2026-09-02",
@@ -4515,6 +4527,17 @@
     "profile": null,
     "sources": [
       "jetbrains-blog"
+    ]
+  },
+  "ekaterina-volodko": {
+    "articles": 1,
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "name": "Ekaterina Volodko",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "kotlin-blog"
     ]
   },
   "elena-kerpeleva": {
@@ -6892,6 +6915,17 @@
       "medium-android-tag"
     ]
   },
+  "joaopinho": {
+    "articles": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "name": "Joaopinho",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "joe-graziano": {
     "articles": 1,
     "first_seen": "2026-11-03",
@@ -7693,9 +7727,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 39,
+    "articles": 40,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -7957,9 +7991,9 @@
     ]
   },
   "lokman": {
-    "articles": 2,
+    "articles": 3,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-19",
     "name": "Lokman",
     "photo": null,
     "profile": null,
@@ -8620,9 +8654,9 @@
     ]
   },
   "maxim-dokuchaev": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-12-18",
     "name": "Maxim Dokuchaev",
     "photo": null,
     "profile": null,
@@ -10084,9 +10118,9 @@
     ]
   },
   "olga-bedrina": {
-    "articles": 8,
+    "articles": 9,
     "first_seen": "2026-07-28",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-18",
     "name": "Olga Bedrina",
     "photo": null,
     "profile": null,
@@ -10530,6 +10564,17 @@
     "first_seen": "2026-08-12",
     "last_seen": "2026-08-14",
     "name": "Pkrgames",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "place-alert": {
+    "articles": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "name": "Place Alert",
     "photo": null,
     "profile": null,
     "sources": [
@@ -11195,9 +11240,9 @@
     ]
   },
   "ravindra-pawar": {
-    "articles": 2,
+    "articles": 3,
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-19",
     "name": "Ravindra Pawar",
     "photo": null,
     "profile": null,
@@ -11778,6 +11823,17 @@
     "profile": null,
     "sources": [
       "medium-android-tag"
+    ]
+  },
+  "rushi": {
+    "articles": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "name": "Rushi",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
     ]
   },
   "russel": {
@@ -12569,6 +12625,17 @@
     "first_seen": "2026-10-08",
     "last_seen": "2026-10-08",
     "name": "Shivani Sisodiya",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "shizukuapk": {
+    "articles": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "name": "ShizukuAPK",
     "photo": null,
     "profile": null,
     "sources": [
@@ -14004,6 +14071,17 @@
     "first_seen": "2026-08-23",
     "last_seen": "2026-08-23",
     "name": "TipTinker",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "title-length-checker": {
+    "articles": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "name": "Title length checker",
     "photo": null,
     "profile": null,
     "sources": [
@@ -22895,6 +22973,17 @@
       "medium-android-tag"
     ]
   },
+  "vishal-solanki": {
+    "articles": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "name": "Vishal Solanki",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "vishamber-lal": {
     "articles": 1,
     "first_seen": "2026-11-18",
@@ -23343,6 +23432,17 @@
     "first_seen": "2026-08-31",
     "last_seen": "2026-08-31",
     "name": "YANBIN HUNG",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "yang-hiroya": {
+    "articles": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "name": "Yang Hiroya",
     "photo": null,
     "profile": null,
     "sources": [
