@@ -121,9 +121,9 @@
     ]
   },
   "ab-nay": {
-    "articles": 10,
+    "articles": 11,
     "first_seen": "2026-07-29",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-20",
     "name": "AB nay",
     "photo": null,
     "profile": null,
@@ -515,6 +515,17 @@
     "first_seen": "2026-08-30",
     "last_seen": "2026-10-17",
     "name": "Ahmed Elkrrai",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
+  "ahmed-nobi": {
+    "articles": 2,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "name": "Ahmed Nobi",
     "photo": null,
     "profile": null,
     "sources": [
@@ -2085,6 +2096,17 @@
       "medium-kotlin-tag"
     ]
   },
+  "arun-singh": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Arun Singh",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "arvin": {
     "articles": 1,
     "first_seen": "2026-11-20",
@@ -3613,7 +3635,7 @@
     ]
   },
   "dan-lew": {
-    "articles": 8,
+    "articles": 9,
     "first_seen": "2026-08-17",
     "last_seen": "2026-09-15",
     "name": "Dan Lew",
@@ -3830,6 +3852,17 @@
     "profile": null,
     "sources": [
       "proandroiddev"
+    ]
+  },
+  "dazzleworth": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Dazzleworth",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
     ]
   },
   "ddsakura": {
@@ -7126,9 +7159,9 @@
     ]
   },
   "kabi": {
-    "articles": 6,
+    "articles": 7,
     "first_seen": "2026-09-10",
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-12-20",
     "name": "Kabi",
     "photo": null,
     "profile": null,
@@ -7727,9 +7760,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 40,
+    "articles": 41,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -8316,6 +8349,17 @@
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
     "name": "Manish Kumar",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "manoj": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Manoj",
     "photo": null,
     "profile": null,
     "sources": [
@@ -9263,6 +9307,17 @@
       "medium-android-tag"
     ]
   },
+  "mosmox-studio": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Mosmox Studio",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "mostafa-gazar": {
     "articles": 1,
     "first_seen": "2026-12-01",
@@ -9419,6 +9474,17 @@
       "medium-kotlin-tag"
     ]
   },
+  "muhammad-waris": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Muhammad Waris",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "muhammadhussainh": {
     "articles": 2,
     "first_seen": "2026-09-30",
@@ -9490,6 +9556,17 @@
     "first_seen": "2026-11-15",
     "last_seen": "2026-11-28",
     "name": "Musaazi Joshua",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "my-hot51": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "My Hot51",
     "photo": null,
     "profile": null,
     "sources": [
@@ -9573,6 +9650,17 @@
       "medium-android-tag"
     ]
   },
+  "nathan-fallet": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Nathan Fallet",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "native-clusters-private-limited": {
     "articles": 1,
     "first_seen": "2026-11-03",
@@ -9613,6 +9701,17 @@
     "first_seen": "2026-07-31",
     "last_seen": "2026-07-31",
     "name": "Navas Khan",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
+  "naveen-udesh": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Naveen Udesh",
     "photo": null,
     "profile": null,
     "sources": [
@@ -12180,15 +12279,16 @@
     ]
   },
   "santiago-mattiauda": {
-    "articles": 5,
+    "articles": 6,
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-19",
     "name": "Santiago Mattiauda",
     "photo": null,
     "profile": null,
     "sources": [
       "medium-kotlin-tag",
-      "medium-android-tag"
+      "medium-android-tag",
+      "proandroiddev"
     ]
   },
   "santosh-mehta": {
@@ -12368,14 +12468,15 @@
     ]
   },
   "sehaj-kahlon": {
-    "articles": 5,
+    "articles": 6,
     "first_seen": "2026-08-15",
-    "last_seen": "2026-09-25",
+    "last_seen": "2026-12-19",
     "name": "Sehaj kahlon",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-kotlin-tag"
+      "medium-kotlin-tag",
+      "proandroiddev"
     ]
   },
   "sergei-neronov": {
@@ -12845,6 +12946,28 @@
     "first_seen": "2026-08-13",
     "last_seen": "2026-08-13",
     "name": "sig03",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "sigmund-todd": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Sigmund Todd",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "signum-hq": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "SIGNUM HQ",
     "photo": null,
     "profile": null,
     "sources": [
@@ -14078,9 +14201,9 @@
     ]
   },
   "title-length-checker": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "name": "Title length checker",
     "photo": null,
     "profile": null,
@@ -14122,9 +14245,9 @@
     ]
   },
   "tomislav-mladenov": {
-    "articles": 6,
+    "articles": 7,
     "first_seen": "2026-08-30",
-    "last_seen": "2026-09-22",
+    "last_seen": "2026-12-19",
     "name": "Tomislav Mladenov",
     "photo": null,
     "profile": null,
@@ -22716,6 +22839,17 @@
     "profile": null,
     "sources": [
       "medium-kotlin-tag"
+    ]
+  },
+  "umer-waqas": {
+    "articles": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "name": "Umer Waqas",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
     ]
   },
   "unbox-daily-hq": {
