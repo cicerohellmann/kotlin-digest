@@ -121,9 +121,9 @@
     ]
   },
   "ab-nay": {
-    "articles": 11,
+    "articles": 12,
     "first_seen": "2026-07-29",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "name": "AB nay",
     "photo": null,
     "profile": null,
@@ -1542,9 +1542,9 @@
     ]
   },
   "android-expert": {
-    "articles": 41,
+    "articles": 42,
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-21",
     "name": "Android Expert",
     "photo": null,
     "profile": null,
@@ -2306,9 +2306,9 @@
     ]
   },
   "aslam-hossin": {
-    "articles": 19,
+    "articles": 20,
     "first_seen": "2026-10-03",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-21",
     "name": "Aslam Hossin",
     "photo": null,
     "profile": null,
@@ -2850,9 +2850,9 @@
     ]
   },
   "blackhat": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-10-02",
-    "last_seen": "2026-10-02",
+    "last_seen": "2026-12-21",
     "name": "BlackHat",
     "photo": null,
     "profile": null,
@@ -3635,7 +3635,7 @@
     ]
   },
   "dan-lew": {
-    "articles": 9,
+    "articles": 10,
     "first_seen": "2026-08-17",
     "last_seen": "2026-09-15",
     "name": "Dan Lew",
@@ -3925,6 +3925,17 @@
     "first_seen": "2026-11-18",
     "last_seen": "2026-11-18",
     "name": "Deepcraft App",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "defi-sensei": {
+    "articles": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "name": "DEFI SENSEI",
     "photo": null,
     "profile": null,
     "sources": [
@@ -6681,6 +6692,17 @@
       "medium-android-tag"
     ]
   },
+  "jason-k": {
+    "articles": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "name": "Jason K",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "jason-kwon": {
     "articles": 16,
     "first_seen": "2026-10-08",
@@ -6720,6 +6742,17 @@
     "first_seen": "2026-10-01",
     "last_seen": "2026-10-01",
     "name": "Jayant Kumar",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
+  "jaydip-umaretiya": {
+    "articles": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "name": "Jaydip Umaretiya",
     "photo": null,
     "profile": null,
     "sources": [
@@ -6949,14 +6982,15 @@
     ]
   },
   "joaopinho": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "name": "Joaopinho",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-android-tag"
+      "medium-android-tag",
+      "medium-kotlin-tag"
     ]
   },
   "joe-graziano": {
@@ -7760,9 +7794,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 41,
+    "articles": 42,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -8964,9 +8998,9 @@
     ]
   },
   "mike-salari": {
-    "articles": 9,
+    "articles": 10,
     "first_seen": "2026-08-23",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-21",
     "name": "Mike Salari",
     "photo": null,
     "profile": null,
@@ -10427,6 +10461,17 @@
       "medium-android-tag"
     ]
   },
+  "patrick-scheibe": {
+    "articles": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "name": "Patrick Scheibe",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "jetbrains-blog"
+    ]
+  },
   "pattharadanai-sanitjairak": {
     "articles": 1,
     "first_seen": "2026-08-16",
@@ -10780,9 +10825,9 @@
     ]
   },
   "prakash-ranjan": {
-    "articles": 7,
+    "articles": 8,
     "first_seen": "2026-08-02",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-21",
     "name": "Prakash Ranjan",
     "photo": null,
     "profile": null,
@@ -11339,9 +11384,9 @@
     ]
   },
   "ravindra-pawar": {
-    "articles": 3,
+    "articles": 4,
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "name": "Ravindra Pawar",
     "photo": null,
     "profile": null,
@@ -13041,9 +13086,9 @@
     ]
   },
   "sixtin-mobile-app-developer": {
-    "articles": 10,
+    "articles": 12,
     "first_seen": "2026-09-12",
-    "last_seen": "2026-10-09",
+    "last_seen": "2026-12-21",
     "name": "Sixtin - Mobile App Developer",
     "photo": null,
     "profile": null,
@@ -13358,6 +13403,17 @@
     "profile": null,
     "sources": [
       "proandroiddev"
+    ]
+  },
+  "stella-tv": {
+    "articles": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "name": "Stella TV",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
     ]
   },
   "stevan-silva": {
@@ -13693,6 +13749,17 @@
       "medium-android-tag"
     ]
   },
+  "system-frame": {
+    "articles": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "name": "System Frame",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "tabish-ahmad": {
     "articles": 1,
     "first_seen": "2026-08-14",
@@ -13886,6 +13953,17 @@
     "first_seen": "2026-07-27",
     "last_seen": "2026-09-21",
     "name": "Tech GSM Softwares",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "tech-in-plain-english": {
+    "articles": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "name": "Tech in Plain English",
     "photo": null,
     "profile": null,
     "sources": [
