@@ -1176,14 +1176,15 @@
     ]
   },
   "amit": {
-    "articles": 2,
+    "articles": 4,
     "first_seen": "2026-08-06",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-22",
     "name": "Amit",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-kotlin-tag"
+      "medium-kotlin-tag",
+      "proandroiddev"
     ]
   },
   "amitavaa-ag": {
@@ -1519,9 +1520,9 @@
     ]
   },
   "android-developers": {
-    "articles": 92,
+    "articles": 93,
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-21",
     "name": "Android Developers",
     "photo": null,
     "profile": null,
@@ -1542,9 +1543,9 @@
     ]
   },
   "android-expert": {
-    "articles": 42,
+    "articles": 43,
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "name": "Android Expert",
     "photo": null,
     "profile": null,
@@ -1566,9 +1567,9 @@
     ]
   },
   "androidlab-by-andre": {
-    "articles": 89,
+    "articles": 94,
     "first_seen": "2026-07-29",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-22",
     "name": "AndroidLab by Andre",
     "photo": null,
     "profile": null,
@@ -2306,14 +2307,15 @@
     ]
   },
   "aslam-hossin": {
-    "articles": 20,
+    "articles": 21,
     "first_seen": "2026-10-03",
     "last_seen": "2026-12-21",
     "name": "Aslam Hossin",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-kotlin-tag"
+      "medium-kotlin-tag",
+      "proandroiddev"
     ]
   },
   "aspiresoftwareconsultancy": {
@@ -3049,9 +3051,9 @@
     ]
   },
   "cedric-ferry": {
-    "articles": 2,
+    "articles": 3,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-22",
     "name": "Cedric Ferry",
     "photo": null,
     "profile": null,
@@ -3635,7 +3637,7 @@
     ]
   },
   "dan-lew": {
-    "articles": 10,
+    "articles": 11,
     "first_seen": "2026-08-17",
     "last_seen": "2026-09-15",
     "name": "Dan Lew",
@@ -5258,14 +5260,15 @@
     ]
   },
   "fzhinkin": {
-    "articles": 2,
+    "articles": 4,
     "first_seen": "2026-10-19",
-    "last_seen": "2026-11-11",
+    "last_seen": "2026-12-22",
     "name": "fzhinkin",
     "photo": null,
     "profile": null,
     "sources": [
-      "lib-serialization"
+      "lib-serialization",
+      "lib-datetime"
     ]
   },
   "g2stechnology": {
@@ -5280,9 +5283,9 @@
     ]
   },
   "gabor-berenyi": {
-    "articles": 4,
+    "articles": 5,
     "first_seen": "2026-07-17",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-21",
     "name": "Gabor Berenyi",
     "photo": null,
     "profile": null,
@@ -7415,6 +7418,17 @@
       "medium-android-tag"
     ]
   },
+  "kashif-mehmood": {
+    "articles": 1,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "name": "Kashif Mehmood",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "proandroiddev"
+    ]
+  },
   "kasim-rangwala": {
     "articles": 1,
     "first_seen": "2026-11-08",
@@ -7539,15 +7553,16 @@
     ]
   },
   "kevin-desai": {
-    "articles": 6,
+    "articles": 7,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-21",
     "name": "Kevin Desai",
     "photo": null,
     "profile": null,
     "sources": [
       "medium-kotlin-tag",
-      "medium-android-tag"
+      "medium-android-tag",
+      "proandroiddev"
     ]
   },
   "kevin-morales": {
@@ -7794,9 +7809,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 42,
+    "articles": 43,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -8223,15 +8238,16 @@
     ]
   },
   "madhuri-sharma": {
-    "articles": 5,
+    "articles": 6,
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-21",
     "name": "Madhuri Sharma",
     "photo": null,
     "profile": null,
     "sources": [
       "medium-android-tag",
-      "medium-kotlin-tag"
+      "medium-kotlin-tag",
+      "proandroiddev"
     ]
   },
   "mahabub-karim": {
@@ -11035,6 +11051,17 @@
       "medium-android-tag"
     ]
   },
+  "priyanshu": {
+    "articles": 1,
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "name": "Priyanshu",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "pseudonotes": {
     "articles": 1,
     "first_seen": "2026-08-31",
@@ -11384,14 +11411,15 @@
     ]
   },
   "ravindra-pawar": {
-    "articles": 4,
+    "articles": 6,
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "name": "Ravindra Pawar",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-kotlin-tag"
+      "medium-kotlin-tag",
+      "medium-android-tag"
     ]
   },
   "rayford": {
@@ -11890,6 +11918,17 @@
     "profile": null,
     "sources": [
       "medium-android-tag"
+    ]
+  },
+  "roman-yarullin": {
+    "articles": 1,
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "name": "Roman Yarullin",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "proandroiddev"
     ]
   },
   "romman-sabbir": {
@@ -12778,9 +12817,9 @@
     ]
   },
   "shizukuapk": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-22",
     "name": "ShizukuAPK",
     "photo": null,
     "profile": null,
@@ -13086,9 +13125,9 @@
     ]
   },
   "sixtin-mobile-app-developer": {
-    "articles": 12,
+    "articles": 17,
     "first_seen": "2026-09-12",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "name": "Sixtin - Mobile App Developer",
     "photo": null,
     "profile": null,
