@@ -1,6 +1,6 @@
 {
   "kotlin": {
-    "score": 81.7708,
+    "score": 85.2291,
     "label": "Kotlin",
     "history": [
       {
@@ -832,11 +832,16 @@
         "date": "2026-12-22",
         "mentions": 4,
         "score": 81.7708
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 5,
+        "score": 85.2291
       }
     ]
   },
   "coroutines": {
-    "score": 19.5104,
+    "score": 19.9496,
     "label": "Coroutines",
     "history": [
       {
@@ -1668,11 +1673,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 19.5104
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 19.9496
       }
     ]
   },
   "flows": {
-    "score": 4.3745,
+    "score": 4.0245,
     "label": "Flows",
     "history": [
       {
@@ -2504,11 +2514,16 @@
         "date": "2026-12-22",
         "mentions": 1,
         "score": 4.3745
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 4.0245
       }
     ]
   },
   "k2-compiler": {
-    "score": 4.696,
+    "score": 6.3203,
     "label": "K2 Compiler",
     "history": [
       {
@@ -3340,6 +3355,11 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 4.696
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 6.3203
       }
     ]
   },
@@ -4176,11 +4196,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.0
       }
     ]
   },
   "kotlin-stdlib": {
-    "score": 2.3834,
+    "score": 2.1927,
     "label": "Kotlin Standard Library",
     "history": [
       {
@@ -5012,11 +5037,16 @@
         "date": "2026-12-22",
         "mentions": 1,
         "score": 2.3834
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 2.1927
       }
     ]
   },
   "sealed-classes": {
-    "score": 2.0662,
+    "score": 1.9009,
     "label": "Sealed Classes",
     "history": [
       {
@@ -5848,11 +5878,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 2.0662
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 1.9009
       }
     ]
   },
   "context-receivers": {
-    "score": 12.052,
+    "score": 11.0878,
     "label": "Context Receivers",
     "history": [
       {
@@ -6684,11 +6719,16 @@
         "date": "2026-12-22",
         "mentions": 2,
         "score": 12.052
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 11.0878
       }
     ]
   },
   "value-classes": {
-    "score": 6.1629,
+    "score": 5.6699,
     "label": "Value Classes",
     "history": [
       {
@@ -7520,11 +7560,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 6.1629
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 5.6699
       }
     ]
   },
   "compose": {
-    "score": 84.8511,
+    "score": 78.063,
     "label": "Jetpack Compose",
     "history": [
       {
@@ -8356,11 +8401,16 @@
         "date": "2026-12-22",
         "mentions": 7,
         "score": 84.8511
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 78.063
       }
     ]
   },
   "compose-multiplatform": {
-    "score": 97.2182,
+    "score": 91.4407,
     "label": "Compose Multiplatform",
     "history": [
       {
@@ -9192,11 +9242,16 @@
         "date": "2026-12-22",
         "mentions": 8,
         "score": 97.2182
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 91.4407
       }
     ]
   },
   "navigation": {
-    "score": 21.2088,
+    "score": 19.5121,
     "label": "Navigation",
     "history": [
       {
@@ -10028,11 +10083,16 @@
         "date": "2026-12-22",
         "mentions": 1,
         "score": 21.2088
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 19.5121
       }
     ]
   },
   "animation": {
-    "score": 3.2818,
+    "score": 3.0193,
     "label": "Animation",
     "history": [
       {
@@ -10864,11 +10924,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 3.2818
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 3.0193
       }
     ]
   },
   "material3": {
-    "score": 23.4839,
+    "score": 21.6052,
     "label": "Material 3",
     "history": [
       {
@@ -11700,11 +11765,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 23.4839
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 21.6052
       }
     ]
   },
   "adaptive-ui": {
-    "score": 7.5677,
+    "score": 6.9623,
     "label": "Adaptive UI",
     "history": [
       {
@@ -12536,11 +12606,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 7.5677
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 6.9623
       }
     ]
   },
   "kmp": {
-    "score": 26.399,
+    "score": 26.2871,
     "label": "Kotlin Multiplatform",
     "history": [
       {
@@ -13372,11 +13447,16 @@
         "date": "2026-12-22",
         "mentions": 1,
         "score": 26.399
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 26.2871
       }
     ]
   },
   "ios-interop": {
-    "score": 2.1236,
+    "score": 1.9537,
     "label": "iOS Interop",
     "history": [
       {
@@ -14208,11 +14288,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 2.1236
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 1.9537
       }
     ]
   },
   "wasm": {
-    "score": 0.9581,
+    "score": 0.8815,
     "label": "Kotlin/Wasm",
     "history": [
       {
@@ -15044,6 +15129,11 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.9581
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.8815
       }
     ]
   },
@@ -15880,11 +15970,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.0
       }
     ]
   },
   "swift-export": {
-    "score": 18.6598,
+    "score": 19.167,
     "label": "Swift Export",
     "history": [
       {
@@ -16716,11 +16811,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 18.6598
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 19.167
       }
     ]
   },
   "hilt": {
-    "score": 1.441,
+    "score": 1.3257,
     "label": "Hilt",
     "history": [
       {
@@ -17552,11 +17652,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 1.441
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 1.3257
       }
     ]
   },
   "koin": {
-    "score": 0.2489,
+    "score": 0.229,
     "label": "Koin",
     "history": [
       {
@@ -18388,6 +18493,11 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.2489
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.229
       }
     ]
   },
@@ -19224,11 +19334,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.0
       }
     ]
   },
   "ktor": {
-    "score": 13.8013,
+    "score": 14.6972,
     "label": "Ktor (Client)",
     "history": [
       {
@@ -20060,11 +20175,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 13.8013
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 14.6972
       }
     ]
   },
   "ktor-server": {
-    "score": 18.3027,
+    "score": 16.8385,
     "label": "Ktor (Server)",
     "history": [
       {
@@ -20896,11 +21016,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 18.3027
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 16.8385
       }
     ]
   },
   "retrofit": {
-    "score": 0.5797,
+    "score": 0.5333,
     "label": "Retrofit",
     "history": [
       {
@@ -21732,11 +21857,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.5797
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.5333
       }
     ]
   },
   "okhttp": {
-    "score": 0.257,
+    "score": 0.2364,
     "label": "OkHttp",
     "history": [
       {
@@ -22568,11 +22698,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.257
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.2364
       }
     ]
   },
   "gradle": {
-    "score": 11.953,
+    "score": 10.9968,
     "label": "Gradle",
     "history": [
       {
@@ -23404,11 +23539,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 11.953
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 10.9968
       }
     ]
   },
   "gradle-plugin": {
-    "score": 17.7867,
+    "score": 16.3638,
     "label": "Gradle Plugin",
     "history": [
       {
@@ -24240,11 +24380,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 17.7867
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 16.3638
       }
     ]
   },
   "version-catalog": {
-    "score": 0.188,
+    "score": 0.173,
     "label": "Version Catalog",
     "history": [
       {
@@ -25076,11 +25221,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.188
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.173
       }
     ]
   },
   "ksp": {
-    "score": 4.1849,
+    "score": 3.8501,
     "label": "KSP",
     "history": [
       {
@@ -25912,6 +26062,11 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 4.1849
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 3.8501
       }
     ]
   },
@@ -26748,11 +26903,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.0
       }
     ]
   },
   "build-logic": {
-    "score": 8.5934,
+    "score": 7.9059,
     "label": "Build Logic / Convention Plugins",
     "history": [
       {
@@ -27584,11 +27744,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 8.5934
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 7.9059
       }
     ]
   },
   "r8-proguard": {
-    "score": 2.5083,
+    "score": 2.3076,
     "label": "R8 / ProGuard",
     "history": [
       {
@@ -28420,11 +28585,16 @@
         "date": "2026-12-22",
         "mentions": 1,
         "score": 2.5083
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 2.3076
       }
     ]
   },
   "android-api": {
-    "score": 0.3217,
+    "score": 0.296,
     "label": "Android API",
     "history": [
       {
@@ -29256,11 +29426,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.3217
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.296
       }
     ]
   },
   "jetpack": {
-    "score": 29.2725,
+    "score": 26.9307,
     "label": "Jetpack",
     "history": [
       {
@@ -30092,11 +30267,16 @@
         "date": "2026-12-22",
         "mentions": 3,
         "score": 29.2725
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 26.9307
       }
     ]
   },
   "room": {
-    "score": 6.8606,
+    "score": 8.3118,
     "label": "Room",
     "history": [
       {
@@ -30928,11 +31108,16 @@
         "date": "2026-12-22",
         "mentions": 1,
         "score": 6.8606
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 8.3118
       }
     ]
   },
   "datastore": {
-    "score": 1.9543,
+    "score": 1.798,
     "label": "DataStore",
     "history": [
       {
@@ -31764,11 +31949,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 1.9543
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 1.798
       }
     ]
   },
   "workmanager": {
-    "score": 2.3323,
+    "score": 2.1457,
     "label": "WorkManager",
     "history": [
       {
@@ -32600,11 +32790,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 2.3323
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 2.1457
       }
     ]
   },
   "wear-os": {
-    "score": 0.7366,
+    "score": 0.6777,
     "label": "Wear OS",
     "history": [
       {
@@ -33436,11 +33631,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.7366
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.6777
       }
     ]
   },
   "android-auto": {
-    "score": 16.0861,
+    "score": 14.7992,
     "label": "Android Auto",
     "history": [
       {
@@ -34272,11 +34472,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 16.0861
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 14.7992
       }
     ]
   },
   "media3": {
-    "score": 2.4899,
+    "score": 2.2907,
     "label": "Media3",
     "history": [
       {
@@ -35108,11 +35313,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 2.4899
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 2.2907
       }
     ]
   },
   "architecture": {
-    "score": 12.5865,
+    "score": 11.5796,
     "label": "Architecture",
     "history": [
       {
@@ -35944,11 +36154,16 @@
         "date": "2026-12-22",
         "mentions": 2,
         "score": 12.5865
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 11.5796
       }
     ]
   },
   "viewmodel": {
-    "score": 6.5997,
+    "score": 6.0717,
     "label": "ViewModel",
     "history": [
       {
@@ -36780,11 +36995,16 @@
         "date": "2026-12-22",
         "mentions": 2,
         "score": 6.5997
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 6.0717
       }
     ]
   },
   "clean-architecture": {
-    "score": 14.7046,
+    "score": 13.5282,
     "label": "Clean Architecture",
     "history": [
       {
@@ -37616,11 +37836,16 @@
         "date": "2026-12-22",
         "mentions": 2,
         "score": 14.7046
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 13.5282
       }
     ]
   },
   "mvi": {
-    "score": 2.0862,
+    "score": 1.9193,
     "label": "MVI",
     "history": [
       {
@@ -38452,11 +38677,16 @@
         "date": "2026-12-22",
         "mentions": 1,
         "score": 2.0862
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 1.9193
       }
     ]
   },
   "mvvm": {
-    "score": 1.9932,
+    "score": 1.8337,
     "label": "MVVM",
     "history": [
       {
@@ -39288,11 +39518,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 1.9932
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 1.8337
       }
     ]
   },
   "spring-kotlin": {
-    "score": 3.3809,
+    "score": 3.1104,
     "label": "Spring + Kotlin",
     "history": [
       {
@@ -40124,11 +40359,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 3.3809
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 3.1104
       }
     ]
   },
   "exposed": {
-    "score": 0.0064,
+    "score": 0.0059,
     "label": "Exposed (DB)",
     "history": [
       {
@@ -40960,11 +41200,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.0064
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.0059
       }
     ]
   },
   "kotlin-backend": {
-    "score": 4.1943,
+    "score": 3.8588,
     "label": "Kotlin Backend",
     "history": [
       {
@@ -41796,11 +42041,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 4.1943
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 3.8588
       }
     ]
   },
   "testing": {
-    "score": 9.453,
+    "score": 8.6968,
     "label": "Testing",
     "history": [
       {
@@ -42632,6 +42882,11 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 9.453
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 8.6968
       }
     ]
   },
@@ -43468,11 +43723,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.0
       }
     ]
   },
   "paparazzi": {
-    "score": 0.0335,
+    "score": 0.0308,
     "label": "Paparazzi",
     "history": [
       {
@@ -44304,11 +44564,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.0335
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.0308
       }
     ]
   },
   "shot": {
-    "score": 4.6911,
+    "score": 6.3158,
     "label": "Shot",
     "history": [
       {
@@ -45140,6 +45405,11 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 4.6911
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 6.3158
       }
     ]
   },
@@ -45974,6 +46244,11 @@
       },
       {
         "date": "2026-12-22",
+        "mentions": 0,
+        "score": 0.0
+      },
+      {
+        "date": "2026-12-23",
         "mentions": 0,
         "score": 0.0
       }
@@ -46812,11 +47087,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 0.0006
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 0.0006
       }
     ]
   },
   "google-io": {
-    "score": 43.7405,
+    "score": 40.2413,
     "label": "Google I/O",
     "history": [
       {
@@ -47648,11 +47928,16 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 43.7405
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 40.2413
       }
     ]
   },
   "android-developers": {
-    "score": 18.1919,
+    "score": 18.7365,
     "label": "Android Developers",
     "history": [
       {
@@ -48484,11 +48769,16 @@
         "date": "2026-12-22",
         "mentions": 1,
         "score": 18.1919
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 1,
+        "score": 18.7365
       }
     ]
   },
   "jetbrains": {
-    "score": 31.0357,
+    "score": 28.5528,
     "label": "JetBrains",
     "history": [
       {
@@ -49320,10 +49610,15 @@
         "date": "2026-12-22",
         "mentions": 0,
         "score": 31.0357
+      },
+      {
+        "date": "2026-12-23",
+        "mentions": 0,
+        "score": 28.5528
       }
     ]
   },
   "_meta": {
-    "last_run": "2026-12-22"
+    "last_run": "2026-12-23"
   }
 }
