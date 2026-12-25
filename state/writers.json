@@ -1543,9 +1543,9 @@
     ]
   },
   "android-development-with-kotlin": {
-    "articles": 3,
+    "articles": 4,
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "name": "Android development with Kotlin",
     "photo": null,
     "profile": null,
@@ -1554,10 +1554,21 @@
       "medium-kotlin-tag"
     ]
   },
+  "android-devs": {
+    "articles": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "name": "Android Devs",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "android-expert": {
-    "articles": 43,
+    "articles": 44,
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-24",
     "name": "Android Expert",
     "photo": null,
     "profile": null,
@@ -3118,9 +3129,9 @@
     ]
   },
   "carlos-mart-nez": {
-    "articles": 4,
+    "articles": 5,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "name": "Carlos Martínez",
     "photo": null,
     "profile": null,
@@ -3726,7 +3737,7 @@
     ]
   },
   "dan-lew": {
-    "articles": 13,
+    "articles": 14,
     "first_seen": "2026-08-17",
     "last_seen": "2026-09-15",
     "name": "Dan Lew",
@@ -3928,6 +3939,17 @@
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-28",
     "name": "David Wairimu",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "david-william-balbino": {
+    "articles": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "name": "David William Balbino",
     "photo": null,
     "profile": null,
     "sources": [
@@ -5149,6 +5171,17 @@
       "medium-android-tag"
     ]
   },
+  "felipe-evangelista-torres-da-luz": {
+    "articles": 1,
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "name": "Felipe Evangelista Torres da Luz",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "fernando-garc-a-lid-n": {
     "articles": 1,
     "first_seen": "2026-07-28",
@@ -5627,9 +5660,9 @@
     ]
   },
   "grateful-messages": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "name": "Grateful Messages",
     "photo": null,
     "profile": null,
@@ -6887,14 +6920,15 @@
     ]
   },
   "jayesh": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-24",
     "name": "Jayesh",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-android-tag"
+      "medium-android-tag",
+      "medium-kotlin-tag"
     ]
   },
   "jayesh-patel": {
@@ -7944,9 +7978,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 45,
+    "articles": 46,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -8541,14 +8575,25 @@
     ]
   },
   "malik-anwaar": {
-    "articles": 3,
+    "articles": 5,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "name": "Malik Anwaar",
     "photo": null,
     "profile": null,
     "sources": [
       "medium-android-tag"
+    ]
+  },
+  "manasash": {
+    "articles": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "name": "Manasash",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
     ]
   },
   "mandapati-bhargava": {
@@ -8795,14 +8840,15 @@
     ]
   },
   "marko-salmela": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-24",
     "name": "Marko Salmela",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-kotlin-tag"
+      "medium-kotlin-tag",
+      "proandroiddev"
     ]
   },
   "martin-cron": {
@@ -9704,9 +9750,9 @@
     ]
   },
   "muhammad-waris": {
-    "articles": 2,
+    "articles": 3,
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "name": "Muhammad Waris",
     "photo": null,
     "profile": null,
@@ -12244,9 +12290,9 @@
     ]
   },
   "sagar-singh": {
-    "articles": 2,
+    "articles": 3,
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "name": "Sagar Singh",
     "photo": null,
     "profile": null,
@@ -12477,9 +12523,9 @@
     ]
   },
   "sandeep-kella": {
-    "articles": 3,
+    "articles": 5,
     "first_seen": "2026-10-15",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-24",
     "name": "Sandeep Kella",
     "photo": null,
     "profile": null,
@@ -12931,6 +12977,17 @@
       "proandroiddev"
     ]
   },
+  "sharif-ahammed-mollik": {
+    "articles": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "name": "Sharif Ahammed Mollik",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "shekhar-sharma": {
     "articles": 1,
     "first_seen": "2026-09-02",
@@ -13206,6 +13263,17 @@
       "medium-android-tag"
     ]
   },
+  "siddharth-pereira": {
+    "articles": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "name": "Siddharth Pereira",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "sidekick-interactive": {
     "articles": 1,
     "first_seen": "2026-09-22",
@@ -13244,6 +13312,17 @@
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-20",
     "name": "SIGNUM HQ",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
+  "signup-games": {
+    "articles": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "name": "Signup games",
     "photo": null,
     "profile": null,
     "sources": [
@@ -14342,6 +14421,17 @@
     "profile": null,
     "sources": [
       "proandroiddev"
+    ]
+  },
+  "thakur-rahul-singh": {
+    "articles": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "name": "Thakur Rahul Singh",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
     ]
   },
   "thanasekar-k": {
