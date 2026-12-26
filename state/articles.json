@@ -1500,116 +1500,6 @@
     "summarized": false
   },
   {
-    "id": "bc6eeaeede0710b1",
-    "title": "A shadow needs a shape, and Compose won’t guess one for you",
-    "url": "https://medium.com/mobilebytesensei/a-shadow-needs-a-shape-and-compose-wont-guess-one-for-you-d1efac846393?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "71207e4dee9848c7",
-    "title": "Four bytes a pixel is the number that decides whether your app gets killed",
-    "url": "https://medium.com/mobilebytesensei/four-bytes-a-pixel-is-the-number-that-decides-whether-your-app-gets-killed-f27e6606e2e9?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "f85f3c6d06212325",
-    "title": "Compose has a dozen animation APIs and one decision tree",
-    "url": "https://medium.com/mobilebytesensei/compose-has-a-dozen-animation-apis-and-one-decision-tree-140771b7ff14?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "a6541534e9c75bde",
-    "title": "You don’t animate from A to B, you declare B and Compose handles the rest",
-    "url": "https://medium.com/mobilebytesensei/you-dont-animate-from-a-to-b-you-declare-b-and-compose-handles-the-rest-e8a53999f2b1?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "1214aeffe38420a8",
-    "title": "updateTransition is a state machine that happens to animate",
-    "url": "https://medium.com/mobilebytesensei/updatetransition-is-a-state-machine-that-happens-to-animate-a63d4a2ff894?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "df53ce5f7e9659d2",
-    "title": "You cannot fade out something that has already left the composition",
-    "url": "https://medium.com/mobilebytesensei/you-cannot-fade-out-something-that-has-already-left-the-composition-170e699a4ec9?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "bebf717ab5f08dd6",
-    "title": "A shared element transition is one element pretending to be two",
-    "url": "https://medium.com/mobilebytesensei/a-shared-element-transition-is-one-element-pretending-to-be-two-25af105fb725?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "d1c7b0190e9835f6",
-    "title": "Take the clock away and animations become testable",
-    "url": "https://medium.com/mobilebytesensei/take-the-clock-away-and-animations-become-testable-5a3d46e013c7?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "7da05aa6069214de",
-    "title": "Compose builds a second tree, and it’s the one your users hear",
-    "url": "https://medium.com/mobilebytesensei/compose-builds-a-second-tree-and-its-the-one-your-users-hear-7fea412fa8e4?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "69778c4cfd274fa2",
-    "title": "One card, four announcements — merging is the fix",
-    "url": "https://medium.com/mobilebytesensei/one-card-four-announcements-merging-is-the-fix-bf751ed53827?source=rss------kotlin-5",
-    "date": "2026-09-27",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "6cd482ddbb182692",
     "title": "A More Reliable Compilation Scheme for Kotlin Multiplatform Modules",
     "url": "https://blog.jetbrains.com/kotlin/2026/09/a-more-reliable-compilation-scheme-for-kotlin-multiplatform-modules/",
@@ -1617,17 +1507,6 @@
     "source_id": "kotlin-blog",
     "author": "Aleksey Zamulla",
     "excerpt": "The current compilation approach to Kotlin Multiplatform projects works, but sometimes can lead to unexpected or hard-to-predict behavior. For example: With Kotlin 2.5.0-Beta1, we introduced an optional “separate compilation” approach to KMP that solves both problems: make the compilation results consistent with IDE analysis, and point more consistently to problematic calls of library code from […]",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "925bf9e73f50cef4",
-    "title": "From a prompt to native Compose UI: building PocketCommunity with A2UI",
-    "url": "https://proandroiddev.com/from-a-prompt-to-native-compose-ui-building-pocketcommunity-with-a2ui-95a3643baed8?source=rss----c72404660798---4",
-    "date": "2026-09-27",
-    "source_id": "proandroiddev",
-    "author": "Akshay Nandwana",
-    "excerpt": "An Android engineering walkthrough of agent-generated interfaces, component catalogs, stateful interactions, and the boundaries your app still needs to own. Ask an AI assistant to help you prepare for a developer conference. A text response can give you a checklist. An interactive response can let you tick an item, inspect the venue, and ask the assistant to update your plan using what you have already completed. That second interaction is what we built in PocketCommunity , the latest app in the",
     "date_uncertain": false,
     "summarized": false
   },
@@ -1852,28 +1731,6 @@
     "summarized": false
   },
   {
-    "id": "b0ccf559a01591d9",
-    "title": "I thought I was finally done with my android app… then Google showed me this",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wryicl/i_thought_i_was_finally_done_with_my_android_app/",
-    "date": "2026-09-27",
-    "source_id": "reddit-androiddev",
-    "author": "/u/FrontBuyer5040",
-    "excerpt": "Month of dev work on my social and communication app, \"Talk To Somebody,\" just hit a confusing wall in Google Play Console. 🙃 App status: Removed by Google Update status: In review I already submitted the requested compliance fixes, so it's actively being reviewed, but the \"Removed\" tag is stressful. Google Play/Android devs: Is this dual status normal during an appeal/fix review? Does it mean reinstatement is possible if the update passes, or should I be worried? Any insight appreciated! 🙏 subm",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "9bab36ee63ed2881",
-    "title": "I kept getting lost in Find Usages rabbit holes, so I built a call graph plugin for IntelliJ / Android Studio",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wrks0j/i_kept_getting_lost_in_find_usages_rabbit_holes/",
-    "date": "2026-09-27",
-    "source_id": "reddit-androiddev",
-    "author": "/u/vishal_2376",
-    "excerpt": "Whenever I open an unfamiliar part of a codebase (or my own code from a few months ago) I end up in the same loop: Find Usages, jump, Go to Declaration, jump again, and five files later I've forgotten where I started. On bigger Compose projects it gets messy fast. So I built Mindmap. Put your cursor inside any Kotlin or Java function, press Alt+G (Option+G on Mac), and it opens a graph of that function: everything that uses it on the left, everything it uses on the right. What it does right now:",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "c44cc79afdf52c92",
     "title": "What encryption approach would you suggest for a privacy-focused file-sharing app?",
     "url": "https://www.reddit.com/r/androiddev/comments/1ws9rfm/what_encryption_approach_would_you_suggest_for_a/",
@@ -1896,17 +1753,6 @@
     "summarized": false
   },
   {
-    "id": "c269dad6cd28bee6",
-    "title": "Should I upgrade to Navigation 3?",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wrqc4u/should_i_upgrade_to_navigation_3/",
-    "date": "2026-09-27",
-    "source_id": "reddit-androiddev",
-    "author": "/u/debz-g",
-    "excerpt": "The codebase I am currently working on is on Navigation 2 and there are no issues with it to be honest. I was looking into migrating to Navigation 3. Of course that will touch almost every part of the code and will require a good amount of QA. Hence I was thinking whether I should upgrade to it or not. I would love to hear everyone's thoughts before I go to my head of engineering with the proposal. submitted by /u/debz-g [link] [comments]",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "dae70b94ec35ffb6",
     "title": "Required 12 poeple to doenload your app",
     "url": "https://www.reddit.com/r/androiddev/comments/1wsbl7f/required_12_poeple_to_doenload_your_app/",
@@ -1918,17 +1764,6 @@
     "summarized": false
   },
   {
-    "id": "31e878531e569273",
-    "title": "Building a real IDE for Android tablets (Kotlin, on-device Linux sandbox, git, Claude Code support) — open source, and looking for devs to help build it:",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wrk074/building_a_real_ide_for_android_tablets_kotlin/",
-    "date": "2026-09-27",
-    "source_id": "reddit-androiddev",
-    "author": "/u/Careful-Nose6639",
-    "excerpt": "https://github.com/ravibh5522/easyIDE submitted by /u/Careful-Nose6639 [link] [comments]",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "c924db3446b0f6b9",
     "title": "what projects can I try out with Android studio",
     "url": "https://www.reddit.com/r/androiddev/comments/1ws61lo/what_projects_can_i_try_out_with_android_studio/",
@@ -1936,28 +1771,6 @@
     "source_id": "reddit-androiddev",
     "author": "/u/gerradsaruni",
     "excerpt": "submitted by /u/gerradsaruni [link] [comments]",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "03bac963940c6cb2",
-    "title": "Android emulator on the browser without QEMU",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wrmuf0/android_emulator_on_the_browser_without_qemu/",
-    "date": "2026-09-27",
-    "source_id": "reddit-androiddev",
-    "author": "/u/kl3jvi",
-    "excerpt": "I have been experimenting recently with a tool that I needed while building and verifying UI tests, and also for sharing updates for an app i am currently doing contract work. Sharing preview builds with the owner was a nightmare, because they were only using an iPhone. this is the tool I build a tool that spawns an android emulator and installs the apk, in seconds. It's really cool and i am thinking on making this a saas, if that works. It's in early development, and i have limited capabilities",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "475ea25678f1a409",
-    "title": "Building an on-device personal agent. Android first because of notification listener + accessibility, or am I underestimating what I’ll hit?",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wrm1vh/building_an_ondevice_personal_agent_android_first/",
-    "date": "2026-09-27",
-    "source_id": "reddit-androiddev",
-    "author": "/u/jonathancheckwise",
-    "excerpt": "Short version: model, memory and index on the phone, per app you choose read / draft / send, internet off by default. Signups so far lean Android, and on paper Android gives me what iOS won't: a notification listener for cross-app awareness and accessibility for the rare action. What I'm not sure about, from people who ship this stuff: how fragile is the notification listener across OEMs (samsung, xiaomi battery killers), is accessibility going to get me flagged by play store review for an agent",
     "date_uncertain": false,
     "summarized": false
   },
@@ -29741,6 +29554,164 @@
     "source_id": "medium-android-tag",
     "author": "Carlos Martínez",
     "excerpt": "In July 2026 one of the most popular TV show trackers on Android shut down. For millions of people it had been the place where years of… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "1a5378f16176632c",
+    "title": "This catch block keeps a cancelled coroutine running",
+    "url": "https://www.youtube.com/shorts/Q-mHpxB0T5g",
+    "date": "2026-12-25",
+    "source_id": "kotlin-youtube",
+    "author": "Kotlin by JetBrains",
+    "excerpt": "catch (e: Exception) swallows the CancellationException from delay, and after cancel() every delay throws again right away.\nThis demo is from our Kotlin Coroutines workshop with Sebastian, which is on our channel.",
+    "date_uncertain": false,
+    "summarized": false,
+    "media_type": "video",
+    "video_id": "Q-mHpxB0T5g",
+    "thumbnail": "https://i2.ytimg.com/vi/Q-mHpxB0T5g/hqdefault.jpg",
+    "is_short": true
+  },
+  {
+    "id": "f27cdb26e774b286",
+    "title": "Building a Reusable Android Streaming Diagnostics Toolkit",
+    "url": "https://medium.com/@swapnasingh9191/figure-1-simplified-streaming-journey-4971a21f206f?source=rss------kotlin-5",
+    "date": "2026-12-26",
+    "source_id": "medium-kotlin-tag",
+    "author": "Swapna Singh",
+    "excerpt": "An engineering journey from isolated logs to correlated diagnostic evidence using Kotlin, Jetpack Compose and Media3. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "2719c7a7a3b91e56",
+    "title": "Turning One JSON into Another with a Spec, Not Code",
+    "url": "https://medium.com/@fresamuel/turning-one-json-into-another-with-a-spec-not-code-72b517d2eafc?source=rss------kotlin-5",
+    "date": "2026-12-25",
+    "source_id": "medium-kotlin-tag",
+    "author": "Samuel Freitas",
+    "excerpt": "A Kotlin engine that maps documents with JSONPath, and what arrays taught me about it Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "8461d9394c0c2409",
+    "title": "Life as an Android Developer in Banking: Building Trust One Release at a Time",
+    "url": "https://medium.com/@sasikumarssk3122/life-as-an-android-developer-in-banking-building-trust-one-release-at-a-time-926fd62a8195?source=rss------kotlin-5",
+    "date": "2026-12-25",
+    "source_id": "medium-kotlin-tag",
+    "author": "sasi kumar",
+    "excerpt": "What happens when building an ordinary mobile application becomes building something people trust with their money? A look behind the… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "655b7d909c7c3fb0",
+    "title": "Your First Week on iPhone After Years of Android: What Will Annoy You",
+    "url": "https://medium.com/@ahmedhassankharall/your-first-week-on-iphone-after-years-of-android-what-will-annoy-you-8303896307f0?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "Ahmed Hassan Kharal",
+    "excerpt": "It’s a good phone. It just has all the light switches in the wrong places. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "66e8473d503487fd",
+    "title": "AetherSX2 en Android: cómo configurarlo en celulares de gama baja sin lag",
+    "url": "https://medium.com/@hishmatmal009/aethersx2-en-android-c%C3%B3mo-configurarlo-en-celulares-de-gama-baja-sin-lag-68818d94fb4f?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "AetherSX2 Guide",
+    "excerpt": "Si tienes un celular modesto y quieres jugar a la PS2, AetherSX2 sigue siendo una de las mejores opciones. El problema es que con los… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "cdd91d07a5727b50",
+    "title": "Google Play Rejected My Production Access After 14 Days of Closed Testing — Here Is What Actually…",
+    "url": "https://medium.com/@oshishbarsagade/google-play-rejected-my-production-access-after-14-days-of-closed-testing-here-is-what-actually-2796301066b4?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "Oshish Barsagade",
+    "excerpt": "At 1:22 AM on Day 14, I finally clicked the blue \"Apply for production\" button for DAYMARK, my solo-built Android habit tracker. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "b457a5aa4d394054",
+    "title": "Por qué capítulo iba? Una app de series que no necesita nuestro servidor para enseñarte tu lista",
+    "url": "https://medium.com/@xarlondeveloper/por-qu%C3%A9-cap%C3%ADtulo-iba-una-app-de-series-que-no-necesita-nuestro-servidor-para-ense%C3%B1arte-tu-lista-99f584c7ceda?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "Carlos Martínez",
+    "excerpt": "A casi todo el que ve varias series a la vez le ha pasado: vuelves a una después de dos semanas y no sabes si ibas por el cuarto o por el… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "9317095eacfb9002",
+    "title": "Why Everyone Is Obsessed With VanLife Simulator (And How to Skip the Grind)",
+    "url": "https://medium.com/@timmothydavidson/why-everyone-is-obsessed-with-vanlife-simulator-and-how-to-skip-the-grind-ff1c1f13207d?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "TimmothyDavidson",
+    "excerpt": "### Trading the 9-to-5 for the open road — right from your phone. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "50ace8233fc7fb19",
+    "title": "PTA Tax on iPhone 16 Pro Max & Samsung S25 Ultra in Pakistan (December 2026): Passport vs CNIC",
+    "url": "https://medium.com/@hammadjaan29/pta-tax-on-iphone-16-pro-max-samsung-s25-ultra-in-pakistan-december-2026-passport-vs-cnic-c4b65cd68c88?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "Hammad Sheikh",
+    "excerpt": "Comparing 60-day passport registration against Filer and Non-Filer CNIC tax rates — plus real Pakistani market math before buying. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "a55f90b667a7233e",
+    "title": "Turning a Spare Android Phone into a SIM Gateway: How It Works and What to Check First",
+    "url": "https://medium.com/@g518hnq2/turning-a-spare-android-phone-into-a-sim-gateway-how-it-works-and-what-to-check-first-f09d3cf59a8c?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "SimsBridge",
+    "excerpt": "Disclosure: I work on SimsBridge. We build both an SMS verification number service and partner software for people who lawfully own spare… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "b0f8211f7c775f16",
+    "title": "SeaSweep is now free on Android: a study-focus app that keeps your games closed",
+    "url": "https://medium.com/@lizaartofbox/seasweep-is-now-free-on-android-a-study-focus-app-that-keeps-your-games-closed-b6d61e06c286?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "Liza",
+    "excerpt": "If you have ever opened your laptop to study and closed it two hours later having played browser games the whole time, SeaSweep is built… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "41f945e551ae11df",
+    "title": "Got a new phone for Christmas? 9 settings to change first",
+    "url": "https://medium.com/@sammybilex/got-a-new-phone-for-christmas-9-settings-to-change-first-52d918b90ab6?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "Oluwatobiloba (Tobi) Bilewu",
+    "excerpt": "Hey, bug catchers! Happy Boxing Day! Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "6b2d20a399963670",
+    "title": "Android app permissions: which ones to refuse, and why",
+    "url": "https://medium.com/@haseebrasheed2345/android-app-permissions-which-ones-to-refuse-and-why-6642bf159d9c?source=rss------android-5",
+    "date": "2026-12-26",
+    "source_id": "medium-android-tag",
+    "author": "Haseeb Rasheed",
+    "excerpt": "When you install an Android app from a file instead of the Play Store, you lose one layer of checking. The permissions screen becomes your… Continue reading on Medium »",
     "date_uncertain": false,
     "summarized": false
   }
