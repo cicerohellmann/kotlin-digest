@@ -131,6 +131,17 @@
       "medium-kotlin-tag"
     ]
   },
+  "abbas-alabura": {
+    "articles": 1,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "name": "Abbas Alabura",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "abbas-haji-esfandiari": {
     "articles": 6,
     "first_seen": "2026-08-22",
@@ -533,9 +544,9 @@
     ]
   },
   "ahmed-hassan-kharal": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-29",
     "name": "Ahmed Hassan Kharal",
     "photo": null,
     "profile": null,
@@ -875,6 +886,17 @@
     "profile": null,
     "sources": [
       "medium-kotlin-tag",
+      "medium-android-tag"
+    ]
+  },
+  "alexa-van-klemp": {
+    "articles": 1,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "name": "Alexa Van Klemp",
+    "photo": null,
+    "profile": null,
+    "sources": [
       "medium-android-tag"
     ]
   },
@@ -1553,9 +1575,9 @@
     ]
   },
   "android-developers": {
-    "articles": 95,
+    "articles": 96,
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "name": "Android Developers",
     "photo": null,
     "profile": null,
@@ -1588,9 +1610,9 @@
     ]
   },
   "android-expert": {
-    "articles": 45,
+    "articles": 46,
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "name": "Android Expert",
     "photo": null,
     "profile": null,
@@ -1879,14 +1901,15 @@
     ]
   },
   "apdeveloperadi": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-29",
     "name": "Apdeveloperadi",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-android-tag"
+      "medium-android-tag",
+      "medium-kotlin-tag"
     ]
   },
   "apk-mod-android": {
@@ -2995,10 +3018,21 @@
       "medium-android-tag"
     ]
   },
+  "bogdan-vladoiu": {
+    "articles": 1,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "name": "Bogdan Vladoiu",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "boudhayan-biswas": {
-    "articles": 9,
+    "articles": 10,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "name": "Boudhayan Biswas",
     "photo": null,
     "profile": null,
@@ -3792,7 +3826,7 @@
     ]
   },
   "dan-lew": {
-    "articles": 17,
+    "articles": 18,
     "first_seen": "2026-08-17",
     "last_seen": "2026-09-15",
     "name": "Dan Lew",
@@ -5826,9 +5860,9 @@
     ]
   },
   "gsmtoolslab": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-29",
     "name": "Gsmtoolslab",
     "photo": null,
     "profile": null,
@@ -6996,6 +7030,17 @@
       "medium-android-tag"
     ]
   },
+  "jason-siffre": {
+    "articles": 1,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "name": "Jason Siffre",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "jasper-blues": {
     "articles": 2,
     "first_seen": "2026-12-02",
@@ -7999,6 +8044,17 @@
       "medium-android-tag"
     ]
   },
+  "kiran-benny-joseph": {
+    "articles": 2,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "name": "Kiran Benny Joseph",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "kiran-kumar-a": {
     "articles": 1,
     "first_seen": "2026-11-19",
@@ -8099,9 +8155,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 50,
+    "articles": 51,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -8154,9 +8210,9 @@
     ]
   },
   "kseniia-shilova": {
-    "articles": 3,
+    "articles": 4,
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-29",
     "name": "Kseniia Shilova",
     "photo": null,
     "profile": null,
@@ -8550,9 +8606,9 @@
     ]
   },
   "madhuri-sharma": {
-    "articles": 6,
+    "articles": 7,
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-28",
     "name": "Madhuri Sharma",
     "photo": null,
     "profile": null,
@@ -12102,9 +12158,9 @@
     ]
   },
   "rishi-banota": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-29",
     "name": "Rishi Banota",
     "photo": null,
     "profile": null,
@@ -12721,9 +12777,9 @@
     ]
   },
   "sandeep-kella": {
-    "articles": 6,
+    "articles": 7,
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "name": "Sandeep Kella",
     "photo": null,
     "profile": null,
@@ -12867,9 +12923,9 @@
     ]
   },
   "sasi-kumar": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "name": "sasi kumar",
     "photo": null,
     "profile": null,
@@ -23515,6 +23571,17 @@
       "medium-android-tag"
     ]
   },
+  "umid-ismayilov": {
+    "articles": 1,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "name": "Umid Ismayilov",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
+    ]
+  },
   "unbox-daily-hq": {
     "articles": 6,
     "first_seen": "2026-08-08",
@@ -23938,9 +24005,9 @@
     ]
   },
   "vunguyentn": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-12-29",
     "name": "Vunguyentn",
     "photo": null,
     "profile": null,
