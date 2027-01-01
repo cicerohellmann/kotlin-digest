@@ -555,9 +555,9 @@
     ]
   },
   "ahmed-hassan-kharal": {
-    "articles": 4,
+    "articles": 5,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "name": "Ahmed Hassan Kharal",
     "photo": null,
     "profile": null,
@@ -722,9 +722,9 @@
     ]
   },
   "akash-codeguyakash": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "name": "Akash (codeguyakash)",
     "photo": null,
     "profile": null,
@@ -1253,9 +1253,9 @@
     ]
   },
   "amit": {
-    "articles": 6,
+    "articles": 7,
     "first_seen": "2026-08-06",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-31",
     "name": "Amit",
     "photo": null,
     "profile": null,
@@ -1632,9 +1632,9 @@
     ]
   },
   "android-expert": {
-    "articles": 48,
+    "articles": 49,
     "first_seen": "2026-07-25",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "name": "Android Expert",
     "photo": null,
     "profile": null,
@@ -1656,9 +1656,9 @@
     ]
   },
   "androidlab-by-andre": {
-    "articles": 100,
+    "articles": 101,
     "first_seen": "2026-07-29",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "name": "AndroidLab by Andre",
     "photo": null,
     "profile": null,
@@ -2430,9 +2430,9 @@
     ]
   },
   "aslam-hossin": {
-    "articles": 24,
+    "articles": 25,
     "first_seen": "2026-10-03",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "name": "Aslam Hossin",
     "photo": null,
     "profile": null,
@@ -3859,7 +3859,7 @@
     ]
   },
   "dan-lew": {
-    "articles": 20,
+    "articles": 21,
     "first_seen": "2026-08-17",
     "last_seen": "2026-09-15",
     "name": "Dan Lew",
@@ -5759,9 +5759,9 @@
     ]
   },
   "get-app-testers": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "name": "Get App Testers",
     "photo": null,
     "profile": null,
@@ -7229,6 +7229,17 @@
       "medium-kotlin-tag"
     ]
   },
+  "jaykishan-sewak": {
+    "articles": 1,
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "name": "Jaykishan Sewak",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "jayvinz": {
     "articles": 4,
     "first_seen": "2026-11-22",
@@ -8276,9 +8287,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 52,
+    "articles": 53,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -8873,9 +8884,9 @@
     ]
   },
   "malik-anwaar": {
-    "articles": 7,
+    "articles": 10,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "name": "Malik Anwaar",
     "photo": null,
     "profile": null,
@@ -11941,9 +11952,9 @@
     ]
   },
   "ramadan-sayed": {
-    "articles": 43,
+    "articles": 44,
     "first_seen": "2026-08-01",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "name": "Ramadan Sayed",
     "photo": null,
     "profile": null,
@@ -13705,6 +13716,17 @@
       "medium-android-tag"
     ]
   },
+  "siddharth-kothari": {
+    "articles": 2,
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "name": "Siddharth Kothari",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
   "siddharth-pereira": {
     "articles": 1,
     "first_seen": "2026-12-25",
@@ -13849,9 +13871,9 @@
     ]
   },
   "sixtin-mobile-app-developer": {
-    "articles": 17,
+    "articles": 20,
     "first_seen": "2026-09-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2027-01-01",
     "name": "Sixtin - Mobile App Developer",
     "photo": null,
     "profile": null,
@@ -14346,14 +14368,15 @@
     ]
   },
   "sunil-kumar": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-07-28",
-    "last_seen": "2026-07-28",
+    "last_seen": "2027-01-01",
     "name": "Sunil Kumar",
     "photo": null,
     "profile": null,
     "sources": [
-      "medium-kotlin-tag"
+      "medium-kotlin-tag",
+      "medium-android-tag"
     ]
   },
   "sunny": {
@@ -24579,15 +24602,16 @@
     ]
   },
   "yogendra-pratap-singh-tech-architect": {
-    "articles": 2,
+    "articles": 3,
     "first_seen": "2026-10-18",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-31",
     "name": "Yogendra Pratap Singh (Tech Architect)",
     "photo": null,
     "profile": null,
     "sources": [
       "medium-android-tag",
-      "medium-kotlin-tag"
+      "medium-kotlin-tag",
+      "proandroiddev"
     ]
   },
   "yonesrabinline": {
