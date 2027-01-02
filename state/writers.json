@@ -1656,9 +1656,9 @@
     ]
   },
   "androidlab-by-andre": {
-    "articles": 101,
+    "articles": 109,
     "first_seen": "2026-07-29",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "name": "AndroidLab by Andre",
     "photo": null,
     "profile": null,
@@ -2714,6 +2714,17 @@
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
     "name": "b1994dev",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
+  "babak-karchini": {
+    "articles": 2,
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "name": "Babak Karchini",
     "photo": null,
     "profile": null,
     "sources": [
@@ -3859,7 +3870,7 @@
     ]
   },
   "dan-lew": {
-    "articles": 21,
+    "articles": 22,
     "first_seen": "2026-08-17",
     "last_seen": "2026-09-15",
     "name": "Dan Lew",
@@ -5948,9 +5959,9 @@
     ]
   },
   "gsm-world": {
-    "articles": 95,
+    "articles": 96,
     "first_seen": "2026-08-29",
-    "last_seen": "2026-12-23",
+    "last_seen": "2027-01-02",
     "name": "GSM World",
     "photo": null,
     "profile": null,
@@ -8287,9 +8298,9 @@
     ]
   },
   "kotlin-by-jetbrains": {
-    "articles": 53,
+    "articles": 54,
     "first_seen": "2026-08-04",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "name": "Kotlin by JetBrains",
     "photo": null,
     "profile": null,
@@ -8884,9 +8895,9 @@
     ]
   },
   "malik-anwaar": {
-    "articles": 10,
+    "articles": 12,
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "name": "Malik Anwaar",
     "photo": null,
     "profile": null,
@@ -9690,6 +9701,17 @@
     "sources": [
       "medium-kotlin-tag",
       "proandroiddev"
+    ]
+  },
+  "mitesh-developer": {
+    "articles": 1,
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "name": "Mitesh Developer",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-android-tag"
     ]
   },
   "mitsal-athaya": {
@@ -11247,6 +11269,17 @@
     "first_seen": "2026-10-02",
     "last_seen": "2026-10-02",
     "name": "Per-Erik Bergman",
+    "photo": null,
+    "profile": null,
+    "sources": [
+      "medium-kotlin-tag"
+    ]
+  },
+  "pethanalakshmis": {
+    "articles": 1,
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "name": "Pethanalakshmis",
     "photo": null,
     "profile": null,
     "sources": [
@@ -13927,9 +13960,9 @@
     ]
   },
   "smarty-trend": {
-    "articles": 1,
+    "articles": 2,
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-25",
+    "last_seen": "2027-01-02",
     "name": "SMARTY Trend",
     "photo": null,
     "profile": null,

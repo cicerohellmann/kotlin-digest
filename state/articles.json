@@ -1500,138 +1500,6 @@
     "summarized": false
   },
   {
-    "id": "4cf9ea9439c79f40",
-    "title": "Moving Local Storage to Jetpack DataStore Without Paying a Cent in Performance",
-    "url": "https://proandroiddev.com/moving-local-storage-to-jetpack-datastore-without-paying-a-cent-in-performance-e709b28719de?source=rss------kotlin-5",
-    "date": "2026-10-04",
-    "source_id": "medium-kotlin-tag",
-    "author": "Taufik Amaryansyah",
-    "excerpt": "How we replaced the storage foundation of a large-scale app, then proved it with numbers. Continue reading on ProAndroidDev »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "d42734943eea15a9",
-    "title": "adb install -r doesn’t kill your app, so your screenshot is a lie",
-    "url": "https://medium.com/mobilebytesensei/adb-install-r-doesnt-kill-your-app-so-your-screenshot-is-a-lie-54d0ab6466ec?source=rss------kotlin-5",
-    "date": "2026-10-04",
-    "source_id": "medium-kotlin-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "b8f0831892af3c95",
-    "title": "Why Your Android Gradle Build Is Slow — and How to Diagnose It",
-    "url": "https://medium.com/@agnihotrikshitiz/why-your-android-gradle-build-is-slow-and-how-to-diagnose-it-cb48abee7c56?source=rss------kotlin-5",
-    "date": "2026-10-04",
-    "source_id": "medium-kotlin-tag",
-    "author": "kshitiz agnihotri",
-    "excerpt": "A five-minute build can turn a tiny edit into a long interruption. In a multi-module Android app, the fix is rarely “make Gradle do… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "81481592a89b2eae",
-    "title": "R8, String Encryption, and Frida Detection: Raising the Cost of Reverse Engineering",
-    "url": "https://medium.com/@legenda4250/r8-string-encryption-and-frida-detection-raising-the-cost-of-reverse-engineering-ee32cf1b7944?source=rss------kotlin-5",
-    "date": "2026-10-04",
-    "source_id": "medium-kotlin-tag",
-    "author": "Alim Reshitov",
-    "excerpt": "An honest look at what obfuscation actually buys a banking app — and what it doesn’t Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "f8bf9367521f9270",
-    "title": "Cloud Storage for Photographers: The Complete Guide",
-    "url": "https://medium.com/@aelxried/cloud-storage-for-photographers-the-complete-guide-66cbbb4339d8?source=rss------kotlin-5",
-    "date": "2026-10-04",
-    "source_id": "medium-kotlin-tag",
-    "author": "Aelxried",
-    "excerpt": "Cloud storage for photographers can protect your photos from drive failure, theft and ransomware. Compare backup features, security, costs… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "fb36f0db0bc90490",
-    "title": "Why Offline-First Inventory Apps Are Harder Than They Look",
-    "url": "https://medium.com/@taufikfredipratama/why-offline-first-inventory-apps-are-harder-than-they-look-6eb0253c0cac?source=rss------kotlin-5",
-    "date": "2026-10-04",
-    "source_id": "medium-kotlin-tag",
-    "author": "Taufik Fredi Pratama",
-    "excerpt": "A quantity looked simple until transfers and physical counts started overlapping. Notes from building a local-first Android inventory… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "8247cd76f252ad90",
-    "title": "Review Santai: Advan Tab A10, Tablet Sejutaan Mid yang Banyak SnK-nya",
-    "url": "https://medium.com/@anggwar/review-santai-advan-tab-a10-tablet-sejutaan-mid-yang-banyak-snk-nya-da1ca29627e1?source=rss------android-5",
-    "date": "2026-10-04",
-    "source_id": "medium-android-tag",
-    "author": "Angga Agia Wardhana",
-    "excerpt": "Bukan buat semua orang, tapi bisa menemani penggunanya. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "5152c9b6d16c09c4",
-    "title": "I Built an App That Paints the Streets You’ve Walked. GPS and Map Matching",
-    "url": "https://medium.com/@vrclub148n1/i-built-an-app-that-paints-the-streets-youve-walked-gps-and-map-matching-0c7d0537673f?source=rss------android-5",
-    "date": "2026-10-04",
-    "source_id": "medium-android-tag",
-    "author": "Ivan",
-    "excerpt": "I moved to another country, and I got hooked on walking around and exploring new places. Then I started traveling, and I wanted to know… Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "144abf9a5353d7b1",
-    "title": "The first inference is the one users judge you on",
-    "url": "https://medium.com/mobilebytesensei/the-first-inference-is-the-one-users-judge-you-on-4dfaff804868?source=rss------android-5",
-    "date": "2026-10-04",
-    "source_id": "medium-android-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "53b0b1b0e3f2752c",
-    "title": "What a local model does to your battery",
-    "url": "https://medium.com/mobilebytesensei/what-a-local-model-does-to-your-battery-378d79e3f99a?source=rss------android-5",
-    "date": "2026-10-04",
-    "source_id": "medium-android-tag",
-    "author": "Rajan Maurya",
-    "excerpt": "Continue reading on MobileByteSensei »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "ca77d25d6955096b",
-    "title": "How to Factory Reset Samsung Phone — Hard Reset Samsung",
-    "url": "https://medium.com/@nur.zuinfo2/how-to-factory-reset-samsung-phone-hard-reset-samsung-4ae760a291d5?source=rss------android-5",
-    "date": "2026-10-04",
-    "source_id": "medium-android-tag",
-    "author": "Ufo187",
-    "excerpt": "I show you how to factory reset any Samsung phone and perform a hard reset to restore your Samsung Android device to factory settings. Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "1d780f0570db9564",
-    "title": "React Native vs. Flutter vs. Native: Why Cure.fit Rebuilt Its Navigation From Scratch",
-    "url": "https://medium.com/@ciphemicacademia/react-native-vs-flutter-vs-native-why-cure-fit-rebuilt-its-navigation-from-scratch-4f3aa658c6d8?source=rss------android-5",
-    "date": "2026-10-04",
-    "source_id": "medium-android-tag",
-    "author": "Ciphemicacademia",
-    "excerpt": "React Native vs. Flutter vs. Native: Why Cure.fit Rebuilt Its Navigation From Scratch Continue reading on Medium »",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "cbd8685cb448d91d",
     "title": "Kotlin Multiplatform iOS build times: what's actually driving the cost",
     "url": "https://johnoreilly.dev/posts/kmp-ios-build-times/",
@@ -1639,17 +1507,6 @@
     "source_id": "john-oreilly",
     "excerpt": "",
     "date_uncertain": true,
-    "summarized": false
-  },
-  {
-    "id": "456af5f694380c73",
-    "title": "Cranpose, Jetpack Compose in Rust",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wx9dqr/cranpose_jetpack_compose_in_rust/",
-    "date": "2026-10-04",
-    "source_id": "reddit-androiddev",
-    "author": "/u/Secure_Pirate9838",
-    "excerpt": "Hello everyone! It's been almost a year since that idea came to my mind, so I would like to share with you and take some feedback. The idea is that in AI era the most popular language would be Rust, and as and Android dev myself I want to transfer my knowledge of Jetpack Compose to the new ecosystem. It also very handy to be able to review the code the AI agents made, at least to understand whats happening. I made this guide that introduces you to the project and how Jetpack Compose translates t",
-    "date_uncertain": false,
     "summarized": false
   },
   {
@@ -1873,17 +1730,6 @@
     "summarized": false
   },
   {
-    "id": "5753aa1de654a804",
-    "title": "I recreated Google Health's Wear OS activity-complete animation using Jetpack Compose",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wxewv1/i_recreated_google_healths_wear_os/",
-    "date": "2026-10-04",
-    "source_id": "reddit-androiddev",
-    "author": "/u/ngcanthony",
-    "excerpt": "I recreated the Google Health app's activity-complete animation for the Wear OS version of my workout tracking app. It took a couple of hours to breakdown their animation but I was finally able to recreate it. Completion badge shape: MaterialShapes.Cookie9Sided.toShape() from Material 3 Expressive. Spin animation: One Animatable with three animateTo calls in a row: Wind down -180° with EaseOutCubic . Whip back up clockwise with EaseInCubic . Loop a slow linear 360° forever. The scale animation r",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
     "id": "3d2f30d0d1f2dded",
     "title": "Using Lazyvim for Android projects",
     "url": "https://www.reddit.com/r/androiddev/comments/1wxyuua/using_lazyvim_for_android_projects/",
@@ -1902,17 +1748,6 @@
     "source_id": "reddit-androiddev",
     "author": "/u/kindast1",
     "excerpt": "I kept running into the same Android development problem. The device was connected, but ADB commands and child processes were using different targets. Port forwarding belonged to one device while the app launched on another. Wireless debugging rotated its port, and a running development process did not necessarily mean that the intended Android app was ready. One selected Android target—from setup to verified UI evidence. What ADB Ready does ADB Ready is an open-source CLI that treats the comple",
-    "date_uncertain": false,
-    "summarized": false
-  },
-  {
-    "id": "2e90d187646eecd4",
-    "title": "ARK-Store for GitHub Android app",
-    "url": "https://www.reddit.com/r/androiddev/comments/1wxk101/arkstore_for_github_android_app/",
-    "date": "2026-10-04",
-    "source_id": "reddit-androiddev",
-    "author": "/u/DoggyStar1",
-    "excerpt": "This is an app that allows anyone to make their own app discoverable by others. If you have a GitHub repository with a downloadable Android app, simply add the “arkstore” topic to it. Our app will automatically scan your app and display it in our store. You can also add your app using only its URL, making it immediately available for others to discover and install. The only requirements are that the app is public and has a GitHub-approved license. Download it here: https://github.com/jrs8205/ARK",
     "date_uncertain": false,
     "summarized": false
   },
@@ -29133,6 +28968,197 @@
     "source_id": "medium-android-tag",
     "author": "Ahmed Hassan Kharal",
     "excerpt": "One short code can send your calls to a stranger. Here’s how to check, and how to undo it. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "f4890547d96c0c25",
+    "title": "Calling launch inside flow { }, and why it doesn't work",
+    "url": "https://www.youtube.com/shorts/q0lK1HJ4Hv0",
+    "date": "2027-01-01",
+    "source_id": "kotlin-youtube",
+    "author": "Kotlin by JetBrains",
+    "excerpt": "FlowCollector isn't thread-safe, so concurrent emissions fail at runtime. The error message points you to channelFlow.\nThe full Kotlin Coroutines workshop with Sebastian is on our channel.",
+    "date_uncertain": false,
+    "summarized": false,
+    "media_type": "video",
+    "video_id": "q0lK1HJ4Hv0",
+    "thumbnail": "https://i2.ytimg.com/vi/q0lK1HJ4Hv0/hqdefault.jpg",
+    "is_short": true
+  },
+  {
+    "id": "626e26d5d0a31c4d",
+    "title": "Compose Preview Screenshot Testing: Is It Time to Drop Paparazzi?",
+    "url": "https://medium.com/@androidlab/compose-preview-screenshot-testing-is-it-time-to-drop-paparazzi-96e8ad4cf6c8?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "AndroidLab by Andre",
+    "excerpt": "Rabbit 2 makes preview-based visual checks easier to review, but the right choice still depends on your Gradle setup and test needs. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "432cf1aceb7a977e",
+    "title": "R8 Keep Rules Android: One Broad Rule Can Block Your Optimizer",
+    "url": "https://medium.com/@androidlab/r8-keep-rules-android-one-broad-rule-can-block-your-optimizer-becdc788c4c2?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "AndroidLab by Andre",
+    "excerpt": "The new analyzer can show which rule is holding R8 back, and AGP 9 gives you a way to isolate a dependency’s rules. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "8af0816a424a2a4f",
+    "title": "Android Studio Planning Mode: Make the Agent Show Its Work",
+    "url": "https://medium.com/@androidlab/android-studio-planning-mode-make-the-agent-show-its-work-af341ff1381d?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "AndroidLab by Andre",
+    "excerpt": "Panda 4 lets you review an implementation plan before code changes begin. Here’s what I check, and when Next Edit Prediction helps. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "c208826c54af92c7",
+    "title": "Kotlin 2.4 K1 Removed: Why languageVersion 1.9 Fails",
+    "url": "https://medium.com/@androidlab/kotlin-2-4-k1-removed-why-languageversion-1-9-fails-569ab4365278?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "AndroidLab by Andre",
+    "excerpt": "Kotlin 2.4 turns a long-warned languageVersion 1.9 setting into a build error; here is the upgrade order I would use. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "3d7627f5052540c1",
+    "title": "Android Predictive Back Gesture Not Working? Check This Callback",
+    "url": "https://medium.com/@androidlab/android-predictive-back-gesture-not-working-check-this-callback-d960b57dfcb5?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "AndroidLab by Andre",
+    "excerpt": "A callback meant for logging can take over Back and suppress the system animation. Here’s what to change in Compose and Activity code. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "1b43685faccab7a2",
+    "title": "Android 17 SMS OTP Protection Could Break Your Login Flow",
+    "url": "https://medium.com/@androidlab/android-17-sms-otp-protection-could-break-your-login-flow-b0db618bdaba?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "AndroidLab by Andre",
+    "excerpt": "Android 17 changes when apps can read OTP messages. Here’s how to keep verification moving without broad SMS access. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "96b437c7d0ec98c9",
+    "title": "Compose onFirstVisible Is Deprecated: Your Feed Needs State",
+    "url": "https://medium.com/@androidlab/compose-onfirstvisible-is-deprecated-your-feed-needs-state-61369ea81478?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "AndroidLab by Andre",
+    "excerpt": "The replacement reports visibility, not “first time”—here’s a small migration pattern for one-shot impressions and animations. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "72728d403579f179",
+    "title": "Android E2E Testing with Maestro: A Practical Guide to Real-World Scenarios",
+    "url": "https://medium.com/@pethanalakshmis/android-e2e-testing-with-maestro-a-practical-guide-to-real-world-scenarios-8b92df714db7?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "Pethanalakshmis",
+    "excerpt": "Explore Android testing tools, automate complete user journeys, and handle payment failures, network issues and duplicate orders. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "c698d9adc59e3fdd",
+    "title": "Kotlin Coroutines on Android, Part 3: Errors, UI State and Work That Must Finish",
+    "url": "https://medium.com/@babak.karchini/kotlin-coroutines-on-android-part-3-errors-ui-state-and-work-that-must-finish-edfe7bd7b3fe?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "Babak Karchini",
+    "excerpt": "Why try/catch sometimes does not catch, how to keep one failure from stopping everything, and how the pieces fit together in an app. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "fb5a25abb8344176",
+    "title": "Kotlin Coroutines on Android, Part 2: Scopes, Cancellation and Timeouts",
+    "url": "https://medium.com/@babak.karchini/kotlin-coroutines-on-android-part-2-scopes-cancellation-and-timeouts-9fc44f2ee0bb?source=rss------kotlin-5",
+    "date": "2027-01-02",
+    "source_id": "medium-kotlin-tag",
+    "author": "Babak Karchini",
+    "excerpt": "Who owns a coroutine, what really happens when you cancel it, and why a one-second timeout can take five seconds. Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "1f2552769196a4f6",
+    "title": "One tiny orb vs eight gym bosses: how to beat every boss in Critter Flick",
+    "url": "https://medium.com/@notifyhub00/one-tiny-orb-vs-eight-gym-bosses-how-to-beat-every-boss-in-critter-flick-d19491be007f?source=rss------android-5",
+    "date": "2027-01-02",
+    "source_id": "medium-android-tag",
+    "author": "Mitesh Developer",
+    "excerpt": "Every region in Critter Flick ends with a gym. Instead of ten little critters running across the arena, there is one big one with a health… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "153cac32b897d98c",
+    "title": "Your Home Wi-Fi Is Slow? 5 Free Fixes Before You Call Your Internet Company",
+    "url": "https://medium.com/@malikanwaar/your-home-wi-fi-is-slow-5-free-fixes-before-you-call-your-internet-company-52765963e88b?source=rss------android-5",
+    "date": "2027-01-02",
+    "source_id": "medium-android-tag",
+    "author": "Malik Anwaar",
+    "excerpt": "Buffering videos, frozen calls, and pages that take forever to load are not always your internet company’s fault. Five free fixes, most of… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "e4173fd09d9d19c7",
+    "title": "Has Your Password Leaked? Check in 2 Minutes — for Free",
+    "url": "https://medium.com/@malikanwaar/has-your-password-leaked-check-in-2-minutes-for-free-e082a5e8ebaf?source=rss------android-5",
+    "date": "2027-01-02",
+    "source_id": "medium-android-tag",
+    "author": "Malik Anwaar",
+    "excerpt": "Millions of passwords leak in data breaches every year, and most people never find out. Here is how to check whether yours is one of them… Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "864faa2cf9b9f484",
+    "title": "Upgrading Bose, JBL & Harman Kardon: Sound & 360° Cam Guide",
+    "url": "https://medium.com/@max.vahnenko/upgrading-bose-jbl-harman-kardon-sound-360-cam-guide-12dffb64dd41?source=rss------android-5",
+    "date": "2027-01-02",
+    "source_id": "medium-android-tag",
+    "author": "SMARTY Trend",
+    "excerpt": "Posted on01/01/2027 by Max Vahn Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "54da8a2bbabdcb25",
+    "title": "GSF ID Viewer Tool Free Download — Extract Google Services Framework ID",
+    "url": "https://medium.com/@chaudharyuzair802/gsf-id-viewer-tool-free-download-extract-google-services-framework-id-3569caa2932e?source=rss------android-5",
+    "date": "2027-01-02",
+    "source_id": "medium-android-tag",
+    "author": "GSM World",
+    "excerpt": "Video Guide: https://youtu.be/txm-2RwNd4Q Continue reading on Medium »",
+    "date_uncertain": false,
+    "summarized": false
+  },
+  {
+    "id": "ec2408dca625d055",
+    "title": "Android Bench LLM Leaderboard: The Score Isn’t Your Stack",
+    "url": "https://medium.com/@androidlab/android-bench-llm-leaderboard-the-score-isnt-your-stack-7b55c781dd77?source=rss------android-5",
+    "date": "2027-01-02",
+    "source_id": "medium-android-tag",
+    "author": "AndroidLab by Andre",
+    "excerpt": "Android Bench gives model comparisons real Android tasks, but your Compose codebase needs its own small, repeatable audition. Continue reading on Medium »",
     "date_uncertain": false,
     "summarized": false
   }
